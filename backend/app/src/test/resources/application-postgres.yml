@@ -1,0 +1,34 @@
+# PostgreSQL integration-test profile — runs against a REAL PostgreSQL instance with PostGIS.
+#
+# Unlike the H2 'test' profile, this exercises the actual PostgreSQL/PostGIS path:
+#   - Flyway migrations V1 + V2
+#   - PostGIS geometry columns and GiST indexes
+#   - Native spatial queries
+#
+# Two ways to run:
+#   A) Local PostgreSQL (this file's defaults), e.g. the sachetsaarthi DB on localhost:5432:
+#        set DB_URL / DB_USERNAME / DB_PASSWORD via environment or backend/.env
+#   B) Testcontainers (docker available) — see PostgisGeoServiceIT which starts its own container.
+#
+# Activate with:  -Dspring.profiles.active=postgres   (or @ActiveProfiles("postgres"))
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/sachetsaarthi}
+    username: ${DB_USERNAME:sachetsaarthi}
+    password: ${DB_PASSWORD:sachetsaarthi}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+sachetsaarthi:
+  security:
+    admin-api-key: test-admin-key
+
+logging:
+  level:
+    in.sachetsaarthi: INFO

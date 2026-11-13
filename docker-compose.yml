@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  # -------------------------------------------------------------
+  # PostgreSQL 16 with PostGIS 3.4 Spatial Extensions
+  # -------------------------------------------------------------
+  sachetsaarthi-db:
+    image: postgis/postgis:16-3.4
+    container_name: sachetsaarthi-db
+    environment:
+      POSTGRES_DB: sachetsaarthi
+      POSTGRES_USER: sachetsaarthi
+      POSTGRES_PASSWORD: sachetsaarthi_secure_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sachetsaarthi -d sachetsaarthi"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - sachetsaarthi-net
+
+  # -------------------------------------------------------------
+  # Local Ollama AI Inference Daemon
+  # -------------------------------------------------------------
+  sachetsaarthi-ollama:
+    image: ollama/ollama:latest
+    container_name: sachetsaarthi-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      - sachetsaarthi-net
+
+  # -------------------------------------------------------------
+  # SachetSaarthi Spring Boot Application
+  # -------------------------------------------------------------
+  sachetsaarthi-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sachetsaarthi-backend
+    depends_on:
+      sachetsaarthi-db:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      SPRING_DATASOURCE_URL: jdbc:postgresql://sachetsaarthi-db:5432/sachetsaarthi
+      SPRING_DATASOURCE_USERNAME: sachetsaarthi
+      SPRING_DATASOURCE_PASSWORD: sachetsaarthi_secure_pass
+      SACHETSAARTHI_AI_OLLAMA_BASE_URL: http://sachetsaarthi-ollama:11434
+    ports:
+      - "8080:8080"
+    volumes:
+      - app_storage:/app/storage
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - sachetsaarthi-net
+
+volumes:
+  pgdata:
+  ollama_models:
+  app_storage:
+
+networks:
+  sachetsaarthi-net:
+    driver: bridge

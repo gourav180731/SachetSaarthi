@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sample CAP 1.2 alert for SachetSaarthi testing.
+  Synthetic data only, no real citizen or government data (see docs/testing/TEST_DATA_POLICY.md).
+  Post it to /api/v1/alerts/cap with an X-Admin-Api-Key header and Content-Type application/xml.
+-->
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>CAP-FLOOD-SAMPLE-001</identifier>
+  <sender>sample-sender@example.gov.in</sender>
+  <sent>2026-07-01T10:00:00Z</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <info>
+    <category>Met</category>
+    <event>Flood</event>
+    <urgency>Immediate</urgency>
+    <severity>Severe</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-07-01T10:00:00Z</effective>
+    <onset>2026-07-01T11:00:00Z</onset>
+    <expires>2030-07-02T10:00:00Z</expires>
+    <headline>Flood warning for sample district</headline>
+    <description>Heavy rainfall is expected to cause flooding in low-lying areas.</description>
+    <instruction>Move to higher ground. Avoid riverbanks and flooded roads.</instruction>
+    <language>en-IN</language>
+    <area>
+      <areaDesc>Sample district riverbank</areaDesc>
+      <polygon>25.0,85.0 25.5,85.0 25.5,85.5 25.0,85.5 25.0,85.0</polygon>
+      <circle>25.25,85.25 10</circle>
+    </area>
+  </info>
+</alert>

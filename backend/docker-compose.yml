@@ -1,0 +1,24 @@
+# Docker Compose for SachetSaarthi local development.
+# Provides PostgreSQL with PostGIS. pgvector is added in Phase 3 (RAG).
+# Usage:  docker compose up -d
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: sachetsaarthi-postgres
+    environment:
+      POSTGRES_DB: sachetsaarthi
+      POSTGRES_USER: sachetsaarthi
+      POSTGRES_PASSWORD: sachetsaarthi
+    ports:
+      # Host port 5433 avoids clashing with any native PostgreSQL on 5432.
+      - "5433:5432"
+    volumes:
+      - sachetsaarthi-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sachetsaarthi -d sachetsaarthi"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sachetsaarthi-pgdata:

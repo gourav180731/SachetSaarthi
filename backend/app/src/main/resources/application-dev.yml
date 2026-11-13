@@ -1,0 +1,15 @@
+# Development profile — local PostgreSQL with PostGIS.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/sachetsaarthi}
+    username: ${DB_USERNAME:sachetsaarthi}
+    password: ${DB_PASSWORD:sachetsaarthi}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+logging:
+  level:
+    in.sachetsaarthi: DEBUG

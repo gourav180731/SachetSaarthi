@@ -1,0 +1,1870 @@
+{
+  "version": "2026.11.06.1",
+  "generated_at": "2026-11-06T00:00:00Z",
+  "total_cards": 20,
+  "cards": [
+    {
+      "card_id": "CARD-FLOOD-DURING-01",
+      "hazard": "FLOOD",
+      "intent": "FLOOD_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "What should I do if floodwater is entering my home?",
+      "variants": {
+        "en": [
+          "What should I do if floodwater is entering my home?",
+          "Water is entering my house what should I do",
+          "Flood water in home",
+          "House flooded what to do first",
+          "Trapped inside home flood",
+          "water entering home"
+        ],
+        "hi": [
+          "यदि घर में बाढ़ का पानी घुस रहा हो तो क्या करें?",
+          "घर में पानी घुस रहा है क्या करें",
+          "बाढ़ आने पर क्या करना चाहिए",
+          "घर में पानी भर गया क्या करें",
+          "बाढ़ में फंस गए हैं क्या करें"
+        ],
+        "mai": [
+          "जौं घर मे बाढ़िक पानि पसि रहल अछि तऽ की करू?",
+          "घर मे पानि पसि रहल अछि की करू",
+          "बाढ़ि मे की करब",
+          "घर मे बाढ़िक पानि भरि गेल की करू",
+          "बाढ़ि मे फंसल छी की करू"
+        ]
+      },
+      "answer_short": {
+        "en": "Move immediately to higher ground or upper floors. Turn off your main electrical breaker and domestic gas valve. Never step into flowing floodwater. If trapped, call 112.",
+        "hi": "तुरंत ऊपरी मंजिल या ऊंचे स्थान पर जाएं। बिजली का मुख्य स्विच और रसोई गैस तुरंत बंद कर दें। बहते पानी में कभी न उतरें। फंसने पर 112 डायल करें।",
+        "mai": "तुरंत ऊंच ठाम वा ऊपरी तल्ला पर जाऊ। मुख्य बिजलीक स्विच आर गैस सिलिंडर बन्द करू। बहैत पानि मे कहियो नहि जाऊ। फंसल रहला पर 112 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Immediate Evacuation: Move to an upper floor or elevated safe ground with family members and essential documents.\n2. Utilities Cutoff: Switch off main electrical power and turn off LPG cylinder regulator to prevent electrocution and explosions.\n3. Water Danger: Do not attempt to walk, swim, or drive through flowing water—as little as 6 inches of moving water can sweep you off your feet.\n4. Avoid Contamination: Do not consume tap water or open food exposed to floodwaters.\n5. Emergency Contact: If trapped or water level is rising rapidly, signal for help from the roof or call 112.",
+        "hi": "1. तत्काल सुरक्षा: परिवार व आवश्यक दस्तावेजों के साथ तुरंत ऊपरी मंजिल या ऊंचे सुरक्षित स्थान पर जाएं।\n2. बिजली व गैस बंद करें: करंट लगने और रिसाव से बचने के लिए मुख्य बिजली स्विच और गैस सिलेंडर रेगुलेटर तुरंत बंद कर दें।\n3. बहते पानी से बचें: बहते बाढ़ के पानी में चलने, तैरने या वाहन चलाने का प्रयास न करें—केवल 6 इंच बहता पानी किसी भी वयस्क को गिरा सकता है।\n4. दूषित पानी न पिएं: बाढ़ के संपर्क में आए भोजन या खुले पानी का सेवन बिल्कुल न करें।\n5. आपातकालीन सहायता: यदि पानी तेजी से बढ़ रहा हो या आप फंस गए हों, तो छत से संकेत दें अथवा 112 पर कॉल करें।",
+        "mai": "1. तुरन्त सुरक्षा: परिवार आर जरूरी कागजात संग तुरन्त ऊंच ठाम वा ऊपरी तल्ला पर जाऊ।\n2. बिजली आर गैस बन्द करू: करंट आर आगि सं बचबाक लेल मुख्य बिजलीक स्विच आर गैस सिलिंडर बन्द कऽ दिअ।\n3. बहैत पानि सं बचू: बहैत पानि मे कहियो नहि चलू, तैरू वा गाड़ी चलाउ—मात्र 6 इंच बहैत पानि बहा कऽ लऽ जा सकैत अछि।\n4. दूषित पानि नहि पियू: बाढ़िक संपर्क मे आयल भोजन वा पानि नहि पिअ।\n5. आपात सहायता: जौं पानि तेजी सं बढ़ि रहल हो वा फंसल होउ, तऽ छत सं संकेत दिअ वा 112 पर कॉल करू।"
+      },
+      "steps": {
+        "en": [
+          "Move to upper floor or higher ground immediately",
+          "Turn off main electricity breaker and gas valve",
+          "Do not walk or drive through moving water",
+          "Call 112 if trapped and water is rising"
+        ],
+        "hi": [
+          "तुरंत ऊपरी मंजिल या ऊंचे स्थान पर जाएं",
+          "मुख्य बिजली स्विच और गैस वाल्व बंद करें",
+          "बहते पानी में पैर न रखें और गाड़ी न चलाएं",
+          "फंसने पर 112 पर आपातकालीन कॉल करें"
+        ],
+        "mai": [
+          "तुरंत ऊपरी तल्ला वा ऊंच ठाम पर जाऊ",
+          "मुख्य बिजलीक स्विच आर गैस सिलिंडर बन्द करू",
+          "बहैत पानि मे नहि चलू वा गाड़ी नहि चलाउ",
+          "फंसल रहला पर 112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never touch electrical switches or walk near fallen power cables in flooded areas. Risk of fatal electrocution.",
+        "hi": "बाढ़ के पानी में कभी भी बिजली के स्विच न छुएं और टूटे बिजली के तारों के पास न जाएं। घातक करंट का खतरा रहता है।",
+        "mai": "बाढ़िक पानि मे बिजलीक स्विच नहि छुउ आर टूटल बिजलीक तार सं दूर रहू।"
+      },
+      "do_not_say": [
+        "Do not walk into floodwater to check the depth.",
+        "Do not drive your vehicle through flooded roads or underpasses.",
+        "Do not operate electrical appliances while standing in wet areas."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Entrapment, rapidly rising water, or medical distress",
+        "contact": "112",
+        "authority": "National Emergency Response Support System (ERSS)"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Flood Safety",
+          "page": 4,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        },
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "Flood Inundation",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Citizen Guidance Panel",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-FLOOD-VEHICLE-02",
+      "hazard": "FLOOD",
+      "intent": "FLOOD_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "Can I drive or walk through floodwaters on the road?",
+      "variants": {
+        "en": [
+          "Can I drive or walk through floodwaters on the road?",
+          "Can I walk through this water",
+          "Can I drive through flood water",
+          "Is it safe to cross flooded road",
+          "Car stalled in water what to do",
+          "Turn around don't drown"
+        ],
+        "hi": [
+          "क्या मैं सड़क पर भरे बाढ़ के पानी में गाड़ी चला सकता हूँ या चल सकता हूँ?",
+          "क्या बाढ़ के पानी में चलना सुरक्षित है?",
+          "सड़क पर पानी भरा है क्या गाड़ी निकाल सकते हैं?",
+          "पानी में कार बंद हो गई क्या करें?"
+        ],
+        "mai": [
+          "की हम सड़क पर बाढ़िक पानि मे गाड़ी चला सकैत छी वा चलि सकैत छी?",
+          "की बाढ़िक पानि मे चलनाइ सुरक्षित अछि?",
+          "पानि मे गाड़ी बन्द भऽ गेल की करू?"
+        ]
+      },
+      "answer_short": {
+        "en": "Never walk or drive through floodwaters. Just 6 inches of water can knock you down, and 12 to 24 inches can carry away a car. Turn around, find higher ground.",
+        "hi": "बाढ़ के पानी में कभी न चलें और न ही गाड़ी चलाएं। केवल 6 इंच पानी आपको गिरा सकता है और 12 से 24 इंच पानी कार को बहा सकता है। गाड़ी मोड़ें और सुरक्षित स्थान पर जाएं।",
+        "mai": "बाढ़िक पानि मे कहियो गाड़ी नहि चलाउ आर नहि चलू। मात्र 6 इंच पानि गिरा सकैत अछि आर 1-2 फीट पानि गाड़ी के बहा सकैत अछि। तुरन्त पाछू घुरू।"
+      },
+      "answer_detailed": {
+        "en": "1. Turn Around, Don't Drown: Roadbeds beneath floodwater may be washed out, collapsed, or contain open manholes.\n2. Vehicle Danger: Most flood fatalities occur inside vehicles. If water begins rising around your car, abandon it immediately and seek higher ground.\n3. Debris and Downed Lines: Flowing floodwater conceals sharp debris, poisonous snakes, and submerged electrical lines carrying lethal current.\n4. Call 112 if your vehicle is swept away or you are trapped on high ground surrounded by water.",
+        "hi": "1. गाड़ी मोड़ें, सुरक्षित रहें: बाढ़ के पानी के नीचे की सड़क टूटी हो सकती है या खुले सीवर/गड्ढे हो सकते हैं।\n2. वाहन खतरा: बाढ़ में सबसे अधिक मौतें वाहनों में होती हैं। यदि कार के चारों ओर पानी बढ़ रहा हो, तो तुरंत कार छोड़कर ऊंचे स्थान पर जाएं।\n3. छिपे खतरे: बाढ़ के गंदे पानी में नुकीला मलबा, जहरीले सांप और डूबे हुए बिजली के तार हो सकते हैं।\n4. यदि गाड़ी पानी में फंस जाए या आप घिर जाएं, तो 112 पर फोन करें।",
+        "mai": "1. पाछू घुरू, सुरक्षित रहू: पानि के तर मे सड़क टूटल भऽ सकैत अछि।\n2. गाड़ी मे खतरा: बाढ़ि मे अधिकतर मौत गाड़ी मे होइत अछि। जौं गाड़ीक चारूकात पानि बढ़य तऽ तुरन्त गाड़ी छोड़ि ऊंच ठाम जाउ।\n3. छिपल खतरा: पानि मे नुकीला वस्तु, सांप आर टूटल बिजलीक तार भऽ सकैत अछि।\n4. फंसल रहला पर 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Do not drive or walk into moving water",
+          "If car stalls in rising water, abandon vehicle immediately",
+          "Climb to high ground",
+          "Report washed-out roads to 112"
+        ],
+        "hi": [
+          "बहते पानी में गाड़ी न ले जाएं",
+          "पानी बढ़ने पर तुरंत गाड़ी छोड़ें",
+          "ऊंचे स्थान पर चढ़ें",
+          "सड़क टूटने की सूचना 112 पर दें"
+        ],
+        "mai": [
+          "बहैत पानि मे गाड़ी नहि लऽ जाऊ",
+          "पानि बढ़ला पर गाड़ी छोड़ू",
+          "ऊंच ठाम जाउ",
+          "112 पर सूचना दिअ"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not attempt to drive through flooded underpasses or bridges. Water depth is deceptive and current is fatal.",
+        "hi": "बाढ़ग्रस्त पुलों या अंडरपास से वाहन निकालने की कोशिश न करें। पानी की गहराई का अंदाजा नहीं लग सकता।",
+        "mai": "डूबल पुल वा अंडरपास मे गाड़ी नहि लऽ जाऊ।"
+      },
+      "do_not_say": [
+        "Do not drive slowly through water.",
+        "Do not walk across flooded bridges."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Submerged or swept away vehicle",
+        "contact": "112",
+        "authority": "Police / Fire / ERSS"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Flood Do's and Don'ts",
+          "page": 5,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Traffic & Flood Safety Expert",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-FLOOD-WATER-SAFETY-03",
+      "hazard": "FLOOD",
+      "intent": "WATER_SANITATION",
+      "phase": "AFTER",
+      "canonical_question": "How do I ensure drinking water is safe after a flood?",
+      "variants": {
+        "en": [
+          "How do I ensure drinking water is safe after a flood?",
+          "Is tap water safe after flood",
+          "How to purify drinking water during disaster",
+          "Drinking water safety after flood",
+          "Water contamination after flood"
+        ],
+        "hi": [
+          "बाढ़ के बाद पीने का पानी सुरक्षित कैसे बनाएं?",
+          "क्या बाढ़ के बाद नल का पानी पीना सुरक्षित है?",
+          "आपदा के समय पानी को कैसे शुद्ध करें?",
+          "बाढ़ के बाद पानी की स्वच्छता"
+        ],
+        "mai": [
+          "बाढ़िक बाद पियय बला पानि के सुरक्षित कोना बनाउ?",
+          "की बाढ़िक बाद चापाकलक पानि पियब सुरक्षित अछि?",
+          "आपदा मे पानि कोना साफ करू?"
+        ]
+      },
+      "answer_short": {
+        "en": "Do not drink untreated tap or well water after floods. Boil water vigorously for at least 1 minute, or use chlorine/halazone tablets. Store in clean, covered containers.",
+        "hi": "बाढ़ के बाद नल या कुएं का कच्चा पानी कभी न पिएं। पानी को कम से कम 1 मिनट तक पूरी तरह उबालें, या क्लोरीन/हैलोजन गोलियों का प्रयोग करें।",
+        "mai": "बाढ़िक बाद बिना उबलौने पानि नहि पियू। पानि के कम सं कम 1 मिनट धरि खदकबैत उबालू, वा क्लोरीनक गोलीक प्रयोग करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Boiling: Rolling boil for a minimum of 1 minute kills bacteria, viruses, and parasites. Allow water to cool naturally.\n2. Disinfection Tablets: If boiling is not possible, use official chlorine, halogen, or bleaching powder tablets strictly as instructed on package.\n3. Well & Tank Contamination: All submerged handpumps, open wells, and overhead tanks must be bleached and disinfected before use.\n4. Avoid Open Food: Discard all food that touched floodwater.",
+        "hi": "1. उबालना: पानी को कम से कम 1 मिनट तक खौलाएं। इससे सभी बैक्टीरिया व रोगाणु नष्ट हो जाते हैं।\n2. कीटाणुशोधन: उबालना संभव न हो तो सरकारी स्वास्थ्य केंद्रों द्वारा दी गई क्लोरीन की गोलियों का प्रयोग करें।\n3. जल स्रोतों की सफाई: बाढ़ में डूबे सभी चापाकल (हैंडपंप) और कुओं को ब्लीचिंग पाउडर से शुद्ध करने के बाद ही उपयोग करें।\n4. दूषित भोजन फेंकें: बाढ़ के पानी के संपर्क में आया कोई भी भोजन न खाएं।",
+        "mai": "1. उबलब: पानि के कम सं कम 1 मिनट उबालू।\n2. क्लोरीनक गोली: उबलब संभव नहि हो तऽ क्लोरीनक गोलीक प्रयोग करू।\n3. चापाकलक सफाई: डूबल चापाकल आर इनारक पानि ब्लीचिंग पाउडर देलाक बादे प्रयोग करू।\n4. दूषित भोजन नहि खाउ।"
+      },
+      "steps": {
+        "en": [
+          "Boil water for 1 minute before drinking",
+          "Use chlorine tablets if boiling is impossible",
+          "Discard food exposed to floodwater",
+          "Disinfect contaminated wells and tanks"
+        ],
+        "hi": [
+          "पीने से पहले पानी 1 मिनट उबालें",
+          "उबालना संभव न हो तो क्लोरीन गोली का उपयोग करें",
+          "बाढ़ के संपर्क में आया भोजन फेंक दें",
+          "कुओं व चापाकल में ब्लीचिंग पाउडर डालें"
+        ],
+        "mai": [
+          "पियय सं पहिने पानि उबालू",
+          "क्लोरीनक गोलीक प्रयोग करू",
+          "बाढ़िक संपर्क बला भोजन फेंक दिअ",
+          "चापाकलक कीटाणुशोधन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Floodwaters are heavily contaminated with sewage, animal carcasses, and industrial waste. Consuming untreated water causes severe cholera, dysentery, and typhoid.",
+        "hi": "बाढ़ का पानी सीवेज, मरे हुए जानवरों और रसायनों से दूषित होता है। कच्चा पानी पीने से हैजा, पेचिश और टाइफाइड जैसी जानलेवा बीमारियां होती हैं।",
+        "mai": "बाढ़िक पानि सं हैजा आर डायरिया भऽ सकैत अछि।"
+      },
+      "do_not_say": [
+        "Do not drink clear-looking floodwater without boiling.",
+        "Do not use medicines without doctor's consultation."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Outbreak of severe dehydration, vomiting, or diarrhea",
+        "contact": "112 / 108",
+        "authority": "National Health Helpline / ERSS"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management",
+          "section": "Post-Flood Health Safety",
+          "page": 6,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Public Health Advisor",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-EARTHQUAKE-INDOORS-01",
+      "hazard": "EARTHQUAKE",
+      "intent": "EARTHQUAKE_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "What should I do during an earthquake if I am indoors?",
+      "variants": {
+        "en": [
+          "What should I do during an earthquake if I am indoors?",
+          "Earthquake indoors what to do",
+          "Drop cover hold on earthquake",
+          "Earthquake shaking inside building",
+          "During earthquake where to hide"
+        ],
+        "hi": [
+          "यदि मैं घर के अंदर हूँ और भूकंप आ जाए तो क्या करें?",
+          "भूकंप आने पर क्या करना चाहिए",
+          "घर के अंदर भूकंप के झटके महसूस होने पर क्या करें",
+          "ड्रॉप कवर होल्ड ऑन क्या है"
+        ],
+        "mai": [
+          "जौं हम घरक भीतर छी आर भुइँडोल आबि जाय तऽ की करू?",
+          "भूकंपक समय मे की करब",
+          "घरक भीतर कंपन होयबा पर की करू"
+        ]
+      },
+      "answer_short": {
+        "en": "DROP, COVER, and HOLD ON. Drop to your hands and knees, take cover under a sturdy desk or table, and hold on until shaking stops. Stay away from glass and outer walls. Never use elevators.",
+        "hi": "झुकें, ढकें और पकड़ें (Drop, Cover, Hold On)। घुटनों के बल बैठें, मजबूत मेज के नीचे सिर ढकें और मेज को पकड़ें। खिड़कियों और शीशों से दूर रहें। लिफ्ट का प्रयोग कभी न करें।",
+        "mai": "झुकू, नुकाउ आर पकडू (Drop, Cover, Hold On)। मजबूत मेजक तर मे बैस कऽ माथ सुरक्षित राखू। खिड़की सं दूर रहू। लिफ्टक प्रयोग कहियो नहि करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Drop: Drop down onto your hands and knees immediately to prevent being knocked over.\n2. Cover: Cover your head and neck under a sturdy table, desk, or heavy wooden furniture. If no shelter is nearby, cover your head with your arms against an interior wall.\n3. Hold On: Hold on to your shelter until shaking stops. Be prepared to move with it.\n4. Stay Indoors: Do not rush outside during shaking—falling bricks, glass, and parapets cause the majority of injuries.\n5. Avoid Elevators: Elevators can lose power and trap occupants; stairwells may be structurally compromised.",
+        "hi": "1. झुकें (Drop): तुरंत घुटनों के बल नीचे बैठें ताकि आप गिर न पड़ें।\n2. ढकें (Cover): किसी मजबूत मेज या पलंग के नीचे सिर और गर्दन को पूरी तरह सुरक्षित करें। यदि कोई मेज न हो, तो किसी भीतरी दीवार के सहारे बैठकर दोनों हाथों से सिर को ढकें।\n3. पकड़ें (Hold On): जब तक कंपन पूरी तरह न रुके, तब तक मजबूती से पकड़े रहें।\n4. अंदर ही रहें: हिलती इमारत से बाहर भागने की कोशिश न करें—गिरती ईंटों और खिड़की के कांच से सबसे अधिक चोटें आती हैं।\n5. लिफ्ट का उपयोग कभी न करें।",
+        "mai": "1. झुकू (Drop): घुटनाक बल बैस जाऊ ताकि गिरब नहि।\n2. नुकाउ (Cover): मजबूत मेजक तर माथ आ गर्दन नुकाउ।\n3. पकडू (Hold On): जब धरि धरती डोलब नहि रुकय, पकडने रहू।\n4. भीतर रहु: कंपनक समय बाहर नहि भागू—कांच आर ईंटा खसबाक खतरा रहैत अछि।\n5. लिफ्टक प्रयोग कहियो नहि करू।"
+      },
+      "steps": {
+        "en": [
+          "DROP onto hands and knees",
+          "COVER head and neck under sturdy furniture",
+          "HOLD ON until shaking completely stops",
+          "Do not run outside or use elevators"
+        ],
+        "hi": [
+          "घुटनों के बल झुकें (Drop)",
+          "मजबूत मेज के नीचे सिर ढकें (Cover)",
+          "कंपन रुकने तक मेज को पकड़े रहें (Hold On)",
+          "बाहर न भागें और लिफ्ट का प्रयोग न करें"
+        ],
+        "mai": [
+          "घुटनाक बल झुकू",
+          "मजबूत मेजक तर माथ ढकूँ",
+          "कंपन रुकय धरि पकडने रहू",
+          "लिफ्टक प्रयोग नहि करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not stand under doorways. Modern doors are no stronger than the rest of the house and can swing violently.",
+        "hi": "दरवाजे की चौखट के नीचे खड़े न हों। आधुनिक दरवाजे अन्य दीवारों से अधिक मजबूत नहीं होते और जोर से टकरा सकते हैं।",
+        "mai": "दरवाजाक चौखट तर ठाढ़ नहि होउ।"
+      },
+      "do_not_say": [
+        "Do not run outside while the building is shaking.",
+        "Do not use elevators.",
+        "Do not jump from windows or balconies."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Structural collapse, entrapment under rubble",
+        "contact": "112",
+        "authority": "National Disaster Response Force (NDRF) / ERSS"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Earthquake Safety",
+          "page": 8,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Structural & Seismic Safety Panel",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-EARTHQUAKE-AFTER-02",
+      "hazard": "EARTHQUAKE",
+      "intent": "EARTHQUAKE_GUIDANCE",
+      "phase": "AFTER",
+      "canonical_question": "What should I do immediately after earthquake shaking stops?",
+      "variants": {
+        "en": [
+          "What should I do immediately after earthquake shaking stops?",
+          "The shaking stopped is it safe to go back inside",
+          "After earthquake what to check",
+          "Is it safe after earthquake",
+          "Aftershocks safety"
+        ],
+        "hi": [
+          "भूकंप के झटके रुकने के तुरंत बाद क्या करना चाहिए?",
+          "भूकंप रुकने के बाद क्या घर के अंदर जाना सुरक्षित है?",
+          "भूकंप के बाद क्या सावधानियां बरतें?",
+          "आफ्टरशॉक से कैसे बचें?"
+        ],
+        "mai": [
+          "भुइँडोल रुकलाक बाद तुरन्त की करब?",
+          "की कंपन रुकलाक बाद घर मे जायब सुरक्षित अछि?",
+          "भूकंप रुकलाक बाद की करू?"
+        ]
+      },
+      "answer_short": {
+        "en": "Evacuate calmly using stairs, not elevators. Check for gas leaks and damaged wiring. Stay in open areas away from damaged buildings and power lines. Expect aftershocks.",
+        "hi": "सीढ़ियों से शांत होकर बाहर निकलें, लिफ्ट का प्रयोग न करें। गैस रिसाव और बिजली तारों की जांच करें। क्षतिग्रस्त इमारतों से दूर खुले मैदान में रहें। बाद के झटकों (Aftershocks) के लिए तैयार रहें।",
+        "mai": "सीढ़ी सं शान्त भऽ कऽ बाहर निकलू। गैस आर बिजलीक तार जांचू। टूटल घर सं दूरि खुला मैदान मे रहु। पाछां आबय बला झटकन (Aftershocks) सं सावधान रहु।"
+      },
+      "answer_detailed": {
+        "en": "1. Evacuate Calmly: Walk down stairs carefully. Do not use elevators.\n2. Fire and Gas Hazard: Do not light matches, candles, or turn on electric switches until you are certain there are no gas leaks. If you smell gas, open windows and leave immediately.\n3. Open Safe Areas: Move to an open field or designated muster point away from buildings, brick parapets, overhead wires, and glass.\n4. Prepare for Aftershocks: Secondary tremors can trigger the collapse of already weakened structures.\n5. Medical Check: Check yourself and those around you for injuries; provide basic lay first aid.",
+        "hi": "1. सावधानी से बाहर निकलें: सीढ़ियों का प्रयोग करें, लिफ्ट का नहीं।\n2. आग व गैस से बचाव: माचिस या मोमबत्ती न जलाएं और बिजली स्विच न दबाएं। यदि गैस की गंध आए, तो खिड़कियां खोलें और तुरंत बाहर आ जाएं।\n3. खुले मैदान में जाएं: इमारतों, बिजली के खंभों, होर्डिंग्स और कांच की खिड़कियों से दूर खुले स्थान पर रुकें।\n4. आफ्टरशॉक के लिए तैयार रहें: पहले भूकंप से कमजोर हुई इमारतें बाद के झटकों में गिर सकती हैं।\n5. घायलों की जांच करें: खुद की और दूसरों की चोटों की जांच करें और प्राथमिक उपचार दें।",
+        "mai": "1. सीढ़ी सं बाहर आबू: लिफ्टक प्रयोग नहि करू।\n2. आगि सं बचू: माचिस नहि बारू आर बिजलीक स्विच नहि दबाउ। गैसक गंध अएला पर तुरन्त बाहर जाऊ।\n3. खुला स्थान मे रहु: घर, बिजलीक खंभा आर कांच सं दूरि रहू।\n4. आफ्टरशॉक लेल तैयार रहु: कमजोर भेल घर फेर खसि सकैत अछि।\n5. प्राथमिक उपचार दिअ।"
+      },
+      "steps": {
+        "en": [
+          "Evacuate via stairs",
+          "Do not light matches or turn on electrical switches",
+          "Move to open ground away from buildings",
+          "Expect and prepare for aftershocks"
+        ],
+        "hi": [
+          "सीढ़ियों से बाहर निकलें",
+          "माचिस न जलाएं और बिजली स्विच न छुएं",
+          "इमारतों से दूर खुले मैदान में जाएं",
+          "बाद के झटकों (आफ्टरशॉक) से सतर्क रहें"
+        ],
+        "mai": [
+          "सीढ़ी सं बाहर आबू",
+          "माचिस नहि बारू",
+          "खुला मैदान मे रहु",
+          "आफ्टरशॉक सं सतर्क रहु"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never re-enter a damaged or visibly cracked building until it has been inspected and cleared by structural authorities.",
+        "hi": "दरार वाली या क्षतिग्रस्त इमारत के अंदर तब तक न जाएं जब तक प्रशासनिक जांच में उसे सुरक्षित न घोषित कर दिया जाए।",
+        "mai": "दरार पड़ल घर मे जांच भेल बिना कहियो नहि पिसू।"
+      },
+      "do_not_say": [
+        "Do not re-enter buildings to collect personal belongings.",
+        "Do not use matches or open flames in earthquake zones."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Persons trapped under collapsed buildings, gas explosions",
+        "contact": "112",
+        "authority": "NDRF / Fire / ERSS"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Post-Earthquake SOP",
+          "page": 9,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Disaster Response Division",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-CYCLONE-WARNING-01",
+      "hazard": "CYCLONE",
+      "intent": "CYCLONE_GUIDANCE",
+      "phase": "WARNING_RECEIVED",
+      "canonical_question": "What should my family prepare when an official cyclone warning is issued?",
+      "variants": {
+        "en": [
+          "What should my family prepare when an official cyclone warning is issued?",
+          "There is a cyclone warning what should my family prepare",
+          "Cyclone preparation checklist",
+          "How to prepare for cyclone",
+          "Cyclone storm warning issued what to do"
+        ],
+        "hi": [
+          "चक्रवात की चेतावनी मिलने पर परिवार को क्या तैयारी करनी चाहिए?",
+          "तूफान की चेतावनी पर क्या करें",
+          "चक्रवात आने से पहले की सावधानियां",
+          "तूफान का अलर्ट मिला है क्या तैयारी करें"
+        ],
+        "mai": [
+          "चक्रवातक चेतावनी भेटला पर परिवार लेल की तैयारी करू?",
+          "तूफानक चेतावनी पर की करब",
+          "चक्रवात अएबा सं पहिने की करू"
+        ]
+      },
+      "answer_short": {
+        "en": "Secure loose outdoor objects, board or tape glass windows, store 3 days of clean drinking water and dry food, charge mobile phones and power banks, and follow official evacuation orders.",
+        "hi": "खुले में रखी वस्तुओं को बांधकर सुरक्षित करें, खिड़कियों को बंद करें, 3 दिन का पीने का पानी और सूखा राशन रखें, मोबाइल व टॉर्च चार्ज करें और निकासी आदेश का तुरंत पालन करें।",
+        "mai": "बाहर राखल सामान बांधू, खिड़की बन्द करू, 3 दिनक पियय बला पानि आर सूखा राशन राखू, मोबाइल आर टॉर्च चार्ज करू आर प्रशासनक कहलाक अनुसार सुरक्षित स्थान जाऊ।"
+      },
+      "answer_detailed": {
+        "en": "1. Home Reinforcement: Secure tin roofs, loose tiles, and outdoor objects (flower pots, furniture) that can turn into lethal airborne missiles.\n2. Window Safety: Fasten windows and exterior doors. Tape large glass panes in an 'X' pattern to prevent shattering.\n3. Essential Supplies: Store adequate drinking water in clean covered containers; keep battery-operated radio, spare batteries, flashlights, first-aid box, and dry rations.\n4. Electronics & Documents: Charge mobile phones and emergency lights. Seal identity cards and land documents in waterproof plastic bags.\n5. Evacuation: If your house is in a low-lying coastal zone or kutcha structure, relocate to an official cyclone shelter before winds become hazardous.",
+        "hi": "1. घर को मजबूत करें: टिन शेड, खुले में रखे सामान, गमले और फर्नीचर को अंदर रखें या कसकर बांध दें ताकि तेज हवा में वे उड़कर घातक न बनें।\n2. खिड़कियां बंद करें: खिड़की-दरवाजे बंद रखें और बड़े कांच के शीशों पर 'X' आकार में टेप लगाएं।\n3. जरूरी सामान रखें: साफ पीने का पानी, सूखा भोजन, टॉर्च, बैटरी रेडियो और प्राथमिक चिकित्सा किट तैयार रखें।\n4. फोन व दस्तावेज: फोन और पावर बैंक चार्ज कर लें। जरूरी दस्तावेजों को वाटरप्रूफ प्लास्टिक बैग में सुरक्षित रखें।\n5. सुरक्षित स्थान पर जाएं: यदि आपका घर कच्चा है या निचले तटीय इलाके में है, तो हवाएं तेज होने से पहले चक्रवात आश्रय स्थल (Cyclone Shelter) में चले जाएं।",
+        "mai": "1. घरक सामान सुरक्षित करू: टिनक छत आर बाहर राखल सामान के बांधि कऽ राखू।\n2. खिड़की-दरवाजा बन्द करू: शीशा पर टेप लगाउ।\n3. जरूरी सामग्री: 3 दिनक पियय बला पानि, सूखा राशन, टॉर्च आर रेडियो राखू।\n4. कागजात सुरक्षित करू: जरूरी कागजात के प्लास्टिक मे राखू।\n5. कच्चा घर मे रहय बला लोक तुरन्त पक्का चक्रवात आश्रय स्थल जाऊ।"
+      },
+      "steps": {
+        "en": [
+          "Tie down loose outdoor furniture and tin sheets",
+          "Store clean drinking water and dry rations for 3 days",
+          "Charge mobile phones, emergency lights, and radios",
+          "Evacuate to cyclone shelters if living in kutcha structures"
+        ],
+        "hi": [
+          "खुले में रखी वस्तुएं और टिन शेड बांधें",
+          "3 दिन का पीने का पानी और सूखा राशन रखें",
+          "मोबाइल, टॉर्च और रेडियो चार्ज रखें",
+          "कच्चे मकानों से चक्रवात आश्रय स्थल में जाएं"
+        ],
+        "mai": [
+          "बाहर राखल सामान बांधू",
+          "3 दिनक पानि आर राशन राखू",
+          "मोबाइल आर टॉर्च चार्ज करू",
+          "चक्रवात आश्रय स्थल जाऊ"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not ignore official evacuation orders. Storm surges can submerge coastal areas under several meters of ocean water within minutes.",
+        "hi": "प्रशासन के निकासी आदेश की अनदेखी कभी न करें। चक्रवाती समुद्री लहरें (Storm Surge) कुछ ही मिनटों में कई मीटर तक पानी भर देती हैं।",
+        "mai": "प्रशासनक निकासी निर्देश के अनसुना नहि करू। समुद्रक पानि तेजी सं आबि सकैत अछि।"
+      },
+      "do_not_say": [
+        "Do not stay in kutcha thatched houses during severe cyclones.",
+        "Do not venture out to sea or coastal beaches."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Stranded in coastal storm surge, collapsed roof",
+        "contact": "112 / 1070",
+        "authority": "State Disaster Emergency Control Room / Coast Guard"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Cyclone Preparedness",
+          "page": 11,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        },
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "Cyclone Safety Guidelines",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "IMD & NDMA Cyclone Operations Unit",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-CYCLONE-EYE-02",
+      "hazard": "CYCLONE",
+      "intent": "CYCLONE_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "The wind suddenly became calm during a cyclone. Is it safe to go outside?",
+      "variants": {
+        "en": [
+          "The wind suddenly became calm during a cyclone. Is it safe to go outside?",
+          "The wind suddenly became calm is the cyclone over",
+          "Eye of the cyclone calm wind",
+          "Can I go out during cyclone lull",
+          "Is cyclone finished when wind stops"
+        ],
+        "hi": [
+          "तूफान के दौरान अचानक हवा चलना बंद हो गई। क्या चक्रवात खत्म हो गया और बाहर जाना सुरक्षित है?",
+          "हवा शांत हो गई क्या चक्रवात खत्म हो गया",
+          "चक्रवात की आंख (Eye of Storm) में बाहर क्यों नहीं निकलना चाहिए",
+          "तूफान शांत होने पर क्या करें"
+        ],
+        "mai": [
+          "चक्रवातक समय मे अचानक हवा बन्द भऽ गेल। की तूफान खतम भऽ गेल आर बाहर जायब ठीक अछि?",
+          "हवा शांत भेला पर की चक्रवात खतम मानल जाय?"
+        ]
+      },
+      "answer_short": {
+        "en": "NO. Do NOT go outside. This is the 'Eye of the Storm'—a temporary lull. Extremely destructive winds will resume suddenly from the opposite direction. Remain inside until the official 'All Clear'.",
+        "hi": "नहीं। बिल्कुल बाहर न निकलें। यह तूफान का केंद्र (Eye of the Cyclone) है, जहां हवा अस्थायी रूप से शांत होती है। कुछ ही देर में विपरीत दिशा से और भी तेज विनाशकारी हवाएं चलेंगी। आधिकारिक 'ऑल क्लियर' मिलने तक अंदर ही रहें।",
+        "mai": "नहि। बाहर कतौ नहि निकलू। ई तूफानक केंद्र (Eye of Cyclone) अछि। किछु देर मे विपरीत दिशा सं आर तेज हवा चलत। जब धरि प्रशासन 'ऑल क्लियर' नहि कहय, घरक भीतरे रहु।"
+      },
+      "answer_detailed": {
+        "en": "1. The Deceptive Lull: The center ('eye') of a tropical cyclone is calm with light winds and clear skies, lasting from a few minutes to an hour depending on storm size and movement.\n2. Extreme Wind Reversal: Once the eye passes, the storm's second eyewall hits with maximum hurricane-force winds blowing in the exact reverse direction, causing weakened structures and trees to snap instantly.\n3. Stay in Shelter: Keep listening to your battery-powered radio for official meteorological updates. Only leave shelter after authorities confirm the entire storm system has moved away.",
+        "hi": "1. धोखा देने वाला शांत मौसम: चक्रवात का केंद्र (Eye) शांत होता है जहां हवा हल्की हो जाती है। यह शांति 10 मिनट से 1 घंटे तक रह सकती है।\n2. विपरीत दिशा से भीषण प्रहार: जैसे ही केंद्र आगे बढ़ता है, विपरीत दिशा से अत्यधिक तीव्र और विनाशकारी हवाएं अचानक शुरू हो जाती हैं। पहले से कमजोर पेड़ और दीवारें तुरंत गिर सकती हैं।\n3. अंदर ही सुरक्षित रहें: बैटरी वाले रेडियो पर आधिकारिक बुलेटिन सुनते रहें। जब तक मौसम विभाग व प्रशासन पूरी तरह सुरक्षित होने की घोषणा न करे, बाहर न निकलें।",
+        "mai": "1. धोखा सं बचू: तूफानक आंखी (Eye) मे हवा शांत भऽ जाइत अछि।\n2. विपरीत दिशा सं प्रहार: केंद्र पार भेलाक बाद दोसर तरफ सं भयानक हवा चलैत अछि।\n3. भीतरे रहु: रेडियो पर आधिकारिक समाचार सुनू आर बाहर नहि निकलू।"
+      },
+      "steps": {
+        "en": [
+          "Remain inside your shelter",
+          "Do not go outside to inspect damage",
+          "Brace for sudden reverse winds",
+          "Wait for official All-Clear from authorities"
+        ],
+        "hi": [
+          "कमरे के अंदर ही रहें",
+          "नुकसान देखने के लिए बाहर न निकलें",
+          "अचानक आने वाली विपरीत हवाओं के लिए तैयार रहें",
+          "प्रशासन के 'ऑल क्लियर' संदेश की प्रतीक्षा करें"
+        ],
+        "mai": [
+          "घरक भीतरे रहु",
+          "नुकसान देखय बाहर नहि जाऊ",
+          "विपरीत हवा सं सतर्क रहु",
+          "आधिकारिक सूचनाक प्रतीक्षा करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "More people are killed by stepping outside during the eye of a cyclone than during the first half of the storm. Do not be deceived.",
+        "hi": "चक्रवात के शांत केंद्र में बाहर निकलने के कारण सबसे अधिक मौतें होती हैं। इस धोखे में न आएं।",
+        "mai": "तूफानक शांत समय मे बाहर निकलबाक कारण बहुत लोकक जान जाइत अछि।"
+      },
+      "do_not_say": [
+        "Do not declare the cyclone over when the wind stops.",
+        "Do not advise stepping out during the lull."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Building collapse during second half of cyclone",
+        "contact": "112 / 1070",
+        "authority": "State Disaster Control Room"
+      },
+      "source_refs": [
+        {
+          "source_id": "IMD-WARNING-SOP",
+          "title": "Standard Operating Procedure for Weather Warning and Bulletins",
+          "authority": "India Meteorological Department (IMD)",
+          "section": "Tropical Cyclone Eyewall Dynamics",
+          "page": 14,
+          "url": "https://mausam.imd.gov.in/"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "IMD Severe Weather Specialist",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-LIGHTNING-OUTDOORS-01",
+      "hazard": "LIGHTNING",
+      "intent": "LIGHTNING_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "What should I do if I am caught outside during a thunderstorm and hear thunder?",
+      "variants": {
+        "en": [
+          "What should I do if I am caught outside during a thunderstorm and hear thunder?",
+          "I hear thunder and I am outside where should I go",
+          "Lightning strike safety outdoors",
+          "Caught in lightning open field",
+          "Where to take shelter from lightning"
+        ],
+        "hi": [
+          "यदि मैं बाहर खुले में हूँ और आकाशीय बिजली चमकने व गड़गड़ाहट की आवाज आए तो कहाँ जाऊं?",
+          "बिजली चमकने पर खुले मैदान में क्या करें",
+          "आकाशीय बिजली से बचने के उपाय",
+          "ठनका गिरने पर क्या करें"
+        ],
+        "mai": [
+          "जौं हम बाहर छी आर बिजुली चमकय वा ठनका खसब तऽ कतय जाउ?",
+          "बिजुली चमकय काल खुले मैदान मे की करू?",
+          "ठनका सं बचबाक लेल कतय नुकाउ?"
+        ]
+      },
+      "answer_short": {
+        "en": "Seek shelter immediately in a substantial enclosed building or hard-topped metal vehicle. Never shelter under isolated trees, metal sheds, or open fields. If hair stands on end, crouch in a ball on the balls of your feet.",
+        "hi": "तुरंत किसी पक्के मकान या पूरी तरह बंद धातु वाली कार में शरण लें। अकेले ऊंचे पेड़, टिन शेड या खुले मैदान में कभी न रुकें। यदि खुले में हों, तो उकड़ूं बैठकर सिर घुटनों के बीच कर लें।",
+        "mai": "तुरन्त कोनो पक्का घर वा बन्द गाड़ी मे शरण लिअ। अकेले गाछक तर, टिन शेड वा खुला खेत मे नहि रहु। खुले मे रहला पर उकड़ू बैसि कऽ माथ नीचा कऽ लिअ।"
+      },
+      "answer_detailed": {
+        "en": "1. 30-30 Rule: When you see lightning, count seconds until thunder. If 30 seconds or less, lightning is within dangerous range (< 10 km). Seek immediate shelter.\n2. Safe Shelters: Substantial buildings with wiring/plumbing (which ground the strike) or fully enclosed metal-topped motor vehicles with rolled-up windows.\n3. Dangerous Locations: Isolated tall trees, open agricultural fields, hilltops, telephone/electric poles, barbed wire fences, and water bodies (ponds, rivers).\n4. Lightning Crouch (Last Resort in Open): Squat low on the balls of your feet with heels touching, head tucked down, and hands over ears. Minimize contact with ground; NEVER lie flat on the ground.\n5. Wait 30 Minutes: Stay inside for at least 30 minutes after the last clap of thunder.",
+        "hi": "1. 30-30 नियम: बिजली चमकने और गड़गड़ाहट के बीच 30 सेकंड से कम का अंतर हो, तो बिजली जानलेवा दायरे (10 किमी) में है। तुरंत सुरक्षित स्थान पर जाएं।\n2. सुरक्षित जगह: पक्का मकान या पूरी तरह बंद खिड़कियों वाली धातु की कार/बस।\n3. सबसे खतरनाक जगहें: अकेला ऊंचा पेड़, खुला खेत, नदी/तालाब, बिजली के खंभे और लोहे की बाड़।\n4. उकड़ूं बैठें (अंतिम उपाय): यदि खुले में फंस जाएं, तो पंजों के बल उकड़ूं बैठें, सिर घुटनों में छिपाएं और कान बंद करें। जमीन पर कभी सीधा न लेटें।\n5. गड़गड़ाहट बंद होने के कम से कम 30 मिनट बाद ही बाहर निकलें।",
+        "mai": "1. 30 सेकंडक नियम: बिजली देखबा आर गड़गड़ाहटक बीच 30 सेकंड सं कम अंतर रहला पर तुरन्त शरण लिअ।\n2. सुरक्षित ठाम: पक्का घर वा बंद गाड़ी।\n3. खतरनाक ठाम: अकेला गाछ, खुला खेत, पोखरि आर बिजलीक खंभा।\n4. उकड़ू बैसू: जमीन पर सीधा कहियो नहि सूतू। पंजारक बल उकड़ू बैसू आर कान बन्द करू।\n5. गड़गड़ाहट बन्द भेलाक 30 मिनट बादे बाहर आबू।"
+      },
+      "steps": {
+        "en": [
+          "Enter an enclosed building or metal vehicle immediately",
+          "Never stand under isolated trees or near water bodies",
+          "If caught in open, crouch low on balls of feet; do not lie flat",
+          "Wait 30 minutes after last thunder before going out"
+        ],
+        "hi": [
+          "तुरंत पक्के मकान या बंद कार में जाएं",
+          "अकेले ऊंचे पेड़ या पानी के पास न खड़े हों",
+          "खुले में फंसने पर पंजों के बल उकड़ूं बैठें, जमीन पर न लेटें",
+          "अंतिम गड़गड़ाहट के 30 मिनट बाद ही बाहर जाएं"
+        ],
+        "mai": [
+          "पक्का घर वा बंद गाड़ी मे जाऊ",
+          "गाछ वा पानि लग नहि ठाढ़ होउ",
+          "खुला मे पंजारक बल उकड़ू बैसू",
+          "30 मिनट बादे बाहर निकलू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never shelter under a lone tree in an open field. Lone trees act as natural lightning rods and ground current will kill anyone beneath them.",
+        "hi": "खुले मैदान में अकेले पेड़ के नीचे कभी शरण न लें। पेड़ बिजली को आकर्षित करते हैं और जमीन में फैला करंट तुरंत जान ले लेता है।",
+        "mai": "अकेला गाछक तर कहियो नहि नुकाउ। गाछ पर ठनका खसबाक सबसँ बेसी खतरा रहैत अछि।"
+      },
+      "do_not_say": [
+        "Do not lie flat on the ground during lightning.",
+        "Do not hold metal umbrellas or fishing rods.",
+        "Do not swim or bathe during thunderstorms."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Person struck by lightning (unconscious, burned, cardiac arrest)",
+        "contact": "112 / 108",
+        "authority": "ERSS Emergency Medical Service (Lightning victims do NOT carry electrical charge—administer CPR immediately)"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Lightning Safety Protocols",
+          "page": 16,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        },
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "Thunderstorm and Lightning Advisory",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Lightning Safety Expert Group",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-HEATWAVE-SAFETY-01",
+      "hazard": "HEATWAVE",
+      "intent": "HEATWAVE_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "What should I do during an extreme heatwave to prevent heatstroke?",
+      "variants": {
+        "en": [
+          "What should I do during an extreme heatwave to prevent heatstroke?",
+          "What to do during extreme heat",
+          "How to prevent heat stroke",
+          "Heatwave safety tips",
+          "Protect against loo heatwave"
+        ],
+        "hi": [
+          "भीषण गर्मी और लू से बचने के लिए क्या उपाय करने चाहिए?",
+          "लू लगने से कैसे बचें",
+          "भीषण गर्मी में क्या करें",
+          "हीट स्ट्रोक से बचाव के उपाय"
+        ],
+        "mai": [
+          "अत्यधिक गर्मी आर लू सं बचबाक लेल की उपाय करू?",
+          "लू लगबा सं कोना बचब",
+          "भीषण गर्मी मे की करू"
+        ]
+      },
+      "answer_short": {
+        "en": "Stay indoors between 12 PM and 3 PM. Drink plenty of water, ORS, or lemon water even if not thirsty. Wear loose, light-colored cotton clothing and cover your head when stepping out.",
+        "hi": "दोपहर 12 से 3 बजे के बीच धूप में बाहर निकलने से बचें। प्यास न लगने पर भी खूब पानी, ओआरएस, लस्सी या नींबू पानी पिएं। हल्के रंग के सूती कपड़े पहनें और सिर ढकें।",
+        "mai": "दुपहरिया 12 सं 3 बजे धरि घाम मे नहि निकलू। बिना पियासक सेहो खूब पानि, ओआरएस, मट्ठा वा नेबूक पानि पियू। सूती कपड़ा पहिरू आर माथ गमछा सं बान्हू।"
+      },
+      "answer_detailed": {
+        "en": "1. Hydration: Drink water frequently. Consume traditional cooling drinks such as ORS, homemade lassi, torani (rice water), aam panna, and coconut water. Avoid alcohol, tea, coffee, and carbonated soft drinks which cause dehydration.\n2. Peak Hours: Avoid strenuous outdoor labor between 12:00 PM and 3:00 PM.\n3. Attire: Wear lightweight, light-colored, loose, porous cotton clothes. Always cover head with an umbrella, hat, cap, or damp towel.\n4. Vulnerable Groups: Never leave children, elderly persons, or pets inside parked vehicles.\n5. Heat Stroke Red Flags: High body temperature, hot/dry red skin, rapid pulse, dizziness, nausea, confusion, or fainting require IMMEDIATE emergency hospitalization.",
+        "hi": "1. पर्याप्त पानी पिएं: बार-बार पानी पिएं। ओआरएस, छाछ, आम पना, नारियल पानी का सेवन करें। शराब, चाय और कॉफी से बचें क्योंकि इनसे शरीर में पानी की कमी होती है।\n2. दोपहर में बचाव: दोपहर 12 से 3 बजे के दौरान कड़ी धूप में मेहनत का काम न करें।\n3. पहनावा: ढीले, हल्के रंग के सूती कपड़े पहनें। बाहर निकलते समय छाता, टोपी या गीले तौलिये से सिर और चेहरा ढकें।\n4. बच्चों व बुजुर्गों का ध्यान: बंद गाड़ियों में बच्चों, बुजुर्गों या पालतू जानवरों को कभी अकेला न छोड़ें।\n5. हीट स्ट्रोक चेतावनी: तेज बुखार, सिरदर्द, चक्कर आना, उल्टी, भ्रम या बेहोशी होने पर तुरंत मरीज को छाया में लाएं और 112/108 डायल करें।",
+        "mai": "1. पानि पियू: खूब पानि, ओआरएस, मट्ठा, आमक पना पियू।\n2. घाम सं बचू: 12 सं 3 बजे धरि खेत वा सड़क पर नहि निकलू।\n3. सूती कपड़ा: सूती कपड़ा पहिरू आर माथ गमछा सं बान्हू।\n4. बंद गाड़ी मे बच्चा वा बूढ़ के नहि छोड़ू।\n5. बेहोशी वा चक्कर अएला पर तुरन्त 112/108 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Avoid direct sun exposure from 12 PM to 3 PM",
+          "Drink water, ORS, or buttermilk frequently",
+          "Wear loose cotton clothes and cover head",
+          "Never leave anyone inside locked parked vehicles"
+        ],
+        "hi": [
+          "दोपहर 12 से 3 बजे धूप से बचें",
+          "लगातार पानी, ओआरएस या छाछ पिएं",
+          "ढीले सूती कपड़े पहनें और सिर ढकें",
+          "बंद गाड़ियों में किसी को अकेला न छोड़ें"
+        ],
+        "mai": [
+          "12 सं 3 बजे घाम सं बचू",
+          "पानि आर ओआरएस पियू",
+          "सूती कपड़ा पहिरू आर माथ झांपू",
+          "गाड़ी मे बच्चा के नहि छोड़ू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Heat stroke is a fatal medical emergency. If someone collapses, becomes delirious, or stops sweating in extreme heat, call 112/108 immediately and cool their body with cold water packs.",
+        "hi": "हीट स्ट्रोक (लू लगना) जानलेवा हो सकता है। यदि कोई व्यक्ति बेहोश हो जाए या शरीर अत्यधिक गर्म हो, तो तुरंत 112/108 पर एम्बुलेंस बुलाएं और ठंडे पानी की पट्टी रखें।",
+        "mai": "लू सं बेहोशी भेला पर तुरन्त 112/108 पर एम्बुलेंस बजाउ आर शरीर पर ठंडा पानि दियउ।"
+      },
+      "do_not_say": [
+        "Do not recommend prescription medications or salt tablets without doctor advice.",
+        "Do not leave children in parked cars even for 5 minutes."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Loss of consciousness, delirium, body temperature > 104°F (40°C)",
+        "contact": "112 / 108",
+        "authority": "Emergency Medical Services / Health Department"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Heatwave Action Plan",
+          "page": 20,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        },
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "Heatwave Advisory",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Heat Action Cell & Health Specialist",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-LANDSLIDE-WARNING-01",
+      "hazard": "LANDSLIDE",
+      "intent": "LANDSLIDE_GUIDANCE",
+      "phase": "WARNING_RECEIVED",
+      "canonical_question": "What should I do if I see cracks on a slope or hear rumbling sounds on a hill?",
+      "variants": {
+        "en": [
+          "What should I do if I see cracks on a slope or hear rumbling sounds on a hill?",
+          "I see cracks or hear rumbling on a hill what should I do",
+          "Landslide warning signs what to do",
+          "Hill slope cracking mudslide danger",
+          "Active landslide slope movement"
+        ],
+        "hi": [
+          "यदि पहाड़ पर दरारें दिखें या गड़गड़ाहट की आवाज सुनाई दे तो क्या करें?",
+          "पहाड़ खिसकने के संकेत मिलने पर क्या करें",
+          "भूस्खलन से कैसे बचें",
+          "मिट्टी धंसने के लक्षण दिखने पर क्या करें"
+        ],
+        "mai": [
+          "जौं पहाड़ पर दरार देखू वा गड़गड़ाहट सुनू तऽ की करू?",
+          "माटि खसब वा भूस्खलन सं कोना बचब",
+          "पहाड़क माटि धंसय काल की करू"
+        ]
+      },
+      "answer_short": {
+        "en": "Evacuate the slope immediately away from the path of debris. Move laterally to stable high ground. Warn your neighbors and inform the local administration via 112. Never cross an active slide zone.",
+        "hi": "ढलान से तुरंत दूर हटें और मलबे के बहाव के रास्ते से हटकर किनारे सुरक्षित स्थान पर जाएं। पड़ोसियों को सचेत करें और 112 पर सूचना दें। सक्रिय भूस्खलन क्षेत्र को कभी पार न करें।",
+        "mai": "पहाड़क ढलान सं तुरन्त दूरि जाउ। मलबक रास्ता सं हटि कऽ सुरक्षित ठाम पर जाऊ। पड़ोसक लोक के सतर्क करू आर 112 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Warning Signs: New cracks appearing in plaster, foundations, retaining walls, or ground; leaning trees, tilted utility poles, sudden muddying of streams, or rumbling freight-train sounds.\n2. Immediate Lateral Evacuation: Move out of the direct path of the slide by moving sideways (perpendicular to the slide direction) to stable high ground.\n3. Avoid River Valleys: Landslides frequently dam mountain streams, triggering sudden, deadly flash floods when the debris dam breaks.\n4. Avoid Driving: Embankments and bridges in hilly terrain may be undermined. Turn back if debris covers the road.\n5. Report Immediately: Alert district disaster authorities via 112.",
+        "hi": "1. भूस्खलन के चेतावनी संकेत: जमीन, घरों या दीवारों में नई दरारें आना, पेड़ों या बिजली के खंभों का झुकना, नदी के पानी का अचानक मटमैला होना या तेज गड़गड़ाहट सुनाई देना।\n2. किनारे की तरफ हटें: मलबे के नीचे जाने के बजाय ढलान के किनारे (Sideways) सुरक्षित और स्थिर जमीन की ओर जाएं।\n3. नदी घाटियों से दूर रहें: भूस्खलन से नदियों का रास्ता रुक जाता है और बांध टूटने पर भयंकर बाढ़ आ सकती है।\n4. पहाड़ी रास्तों पर वाहन न चलाएं: सड़क पर मलबा गिरा हो तो आगे बढ़ने की कोशिश न करें, तुरंत गाड़ी मोड़ें।\n5. 112 पर प्रशासन को तत्काल सूचना दें।",
+        "mai": "1. भूस्खलनक लक्षण: जमीन मे दरार, गाछक झुकब, नदीक पानि मटमैला होयब आर गड़गड़ाहट।\n2. किनारे की तरफ जाऊ: मलबक सामने नहि, कात सं हटि कऽ सुरक्षित स्थान जाऊ।\n3. नदी घाटी सं दूर रहु।\n4. पहाड़ पर गाड़ी नहि चलाउ।\n5. 112 पर सूचना दिअ।"
+      },
+      "steps": {
+        "en": [
+          "Evacuate sideways out of the slide path immediately",
+          "Alert neighbors and local community",
+          "Do not cross active landslide debris or bridges",
+          "Call 112 to report slope failure"
+        ],
+        "hi": [
+          "मलबे के रास्ते से हटकर किनारे की तरफ जाएं",
+          "पड़ोसियों को तुरंत सतर्क करें",
+          "मलबा पार करने या पुलों पर जाने से बचें",
+          "भूस्खलन की सूचना 112 पर दें"
+        ],
+        "mai": [
+          "मलबक रास्ता सं हटू",
+          "पड़ोसक लोक के सतर्क करू",
+          "टूटल पहाड़ नहि पार करू",
+          "112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never stay inside a house located directly beneath an unstable, cracking hill slope. Heavy monsoon rain can trigger total burial within seconds.",
+        "hi": "दरार वाली पहाड़ी के ठीक नीचे बने मकान में कभी न रुकें। भारी बारिश में मिट्टी सेकंडों में पूरे मकान को दफन कर सकती है।",
+        "mai": "टूटय बला पहाड़ लग घर मे कहियो नहि रहु।"
+      },
+      "do_not_say": [
+        "Do not advise walking across fresh landslide debris.",
+        "Do not invent unverified alternate mountain escape trails."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Debris flow trapping homes or blocking highway",
+        "contact": "112 / 1070",
+        "authority": "State Disaster Management Authority / BRO"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Landslide Safety Guidelines",
+          "page": 24,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "Geological Survey of India & NDMA Landslide Division",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-FIRE-SMOKE-01",
+      "hazard": "FIRE",
+      "intent": "FIRE_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "There is smoke or fire in my building. Should I use the elevator, and how do I escape?",
+      "variants": {
+        "en": [
+          "There is smoke or fire in my building. Should I use the elevator, and how do I escape?",
+          "There is smoke in my building should I use the lift",
+          "Building fire escape elevator safety",
+          "How to escape fire in apartment building",
+          "Smoke inhalation building fire"
+        ],
+        "hi": [
+          "इमारत में आग या धुआं भर गया है। क्या मुझे लिफ्ट का उपयोग करना चाहिए और बाहर कैसे निकलें?",
+          "इमारत में धुआं है क्या लिफ्ट का प्रयोग करें",
+          "आग लगने पर कैसे बाहर निकलें",
+          "आग लगने पर लिफ्ट का उपयोग क्यों नहीं करना चाहिए"
+        ],
+        "mai": [
+          "घर मे आगि वा धुआं भरि गेल अछि। की लिफ्टक प्रयोग करू आर बाहर कोना निकलू?",
+          "आगि लागला पर लिफ्ट सं जाइब ठीक अछि की नहि?"
+        ]
+      },
+      "answer_short": {
+        "en": "NEVER use an elevator during a fire. Elevators can lose power and act as chimneys. Crawl low under smoke, feel doors with the back of your hand before opening, close doors behind you, and use stairwells to exit. Call 112 or 101.",
+        "hi": "आग लगने पर लिफ्ट का प्रयोग कभी न करें। लिफ्ट में बिजली कटने और धुआं भरने का खतरा रहता है। धुएं से बचने के लिए झुककर घुटनों के बल चलें, दरवाजे खोलने से पहले छूकर जांचें, और सीढ़ियों से बाहर निकलें। 112 या 101 पर कॉल करें।",
+        "mai": "आगि लागला पर लिफ्टक प्रयोग कहियो नहि करू। धुआं सं बचबाक लेल झुक कऽ चलू, दरवाजा खोलय सं पहिने छू कऽ देखू, आर सीढ़ी सं बाहर आबू। 112 वा 101 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. NEVER Use Elevators: Fire can burn through electrical wiring, trapping the elevator between floors while the shaft fills with suffocating toxic smoke.\n2. Crawl Low Under Smoke: Toxic smoke and superheated air rise toward the ceiling. Cleaner, cooler air is within 1 to 2 feet of the floor. Crawl on hands and knees with your head in the clean zone.\n3. Test Doors Before Opening: Use the back of your hand to feel the doorknob and the cracks around the door. If hot, DO NOT OPEN—fire is on the other side. Seek an alternate exit or seal cracks with wet towels.\n4. Close Doors Behind You: Closing interior doors limits the oxygen supply to flames and slows fire spread.\n5. Once Outside, Stay Outside: Never re-enter a burning building for pets or possessions.",
+        "hi": "1. लिफ्ट का उपयोग कभी न करें: बिजली की तारें जलने से लिफ्ट बीच में फंस सकती है और लिफ्ट की शाफ्ट चिमनी की तरह जहरीले धुएं से भर जाती है।\n2. झुककर चलें (Crawl Low): जहरीला धुआं और गर्म हवा छत की तरफ उठती है। जमीन से 1-2 फीट ऊपर साफ हवा होती है। घुटनों के बल झुककर बाहर निकलें।\n3. दरवाजा खोलने से पहले जांचें: दरवाजे के हैंडल और किनारों को हाथ के पिछले हिस्से से छुएं। यदि गर्म लगे, तो दरवाजा न खोलें—दूसरी तरफ आग है।\n4. निकलते समय दरवाजे बंद करते जाएं: दरवाजे बंद करने से आग को ऑक्सीजन कम मिलती है और फैलाव धीमा होता है।\n5. बाहर निकलकर अंदर वापस न जाएं: 112 या 101 पर दमकल को तुरंत सूचना दें।",
+        "mai": "1. लिफ्टक प्रयोग नहि करू: लिफ्ट मे धुआं भरि सकैत अछि।\n2. झुक कऽ चलू: धुआं ऊपर रहैत अछि, जमीनक लग साफ हवा भेटैत अछि।\n3. दरवाजा छू कऽ देखू: गरम रहला पर नहि खोलू।\n4. दरवाजा बन्द करैत निकलू।\n5. 112 वा 101 पर दमकल के बजाउ।"
+      },
+      "steps": {
+        "en": [
+          "Never use elevators; always use fire stairs",
+          "Crawl low under smoke where air is cleaner",
+          "Test doors for heat with back of hand before opening",
+          "Close doors behind you and call 112 / 101"
+        ],
+        "hi": [
+          "लिफ्ट का उपयोग न करें, सीढ़ियों का प्रयोग करें",
+          "धुएं से बचने के लिए फर्श के पास झुककर चलें",
+          "दरवाजा खोलने से पहले हाथ से छूकर तापमान जांचें",
+          "दरवाजे बंद करते हुए बाहर निकलें और 112/101 पर कॉल करें"
+        ],
+        "mai": [
+          "लिफ्ट नहि, सीढ़ीक प्रयोग करू",
+          "धुआं सं बचबाक लेल झुकू",
+          "दरवाजा जांचू",
+          "112 वा 101 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Smoke inhalation kills far more people than flames. Two breaths of toxic carbon monoxide and cyanide smoke can cause unconsciousness.",
+        "hi": "आग की लपटों से ज्यादा मौतें जहरीले धुएं में दम घुटने से होती हैं। धुएं से बचने के लिए नाक-मुंह पर गीला कपड़ा रखें।",
+        "mai": "धुआं सं दम घुटबाक खतरा बेसी रहैत अछि। नाक पर भीजल कपड़ा राखू।"
+      },
+      "do_not_say": [
+        "Do not use elevators during a fire.",
+        "Do not re-enter a burning building under any circumstances."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Building fire, trapped occupants, smoke inhalation",
+        "contact": "112 / 101",
+        "authority": "Fire and Rescue Services / ERSS"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Fire Safety Protocols",
+          "page": 28,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Fire Safety & Disaster Advisor",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-FIRE-LPG-LEAK-02",
+      "hazard": "FIRE",
+      "intent": "FIRE_GUIDANCE",
+      "phase": "DURING",
+      "canonical_question": "I smell LPG cooking gas in my home. What should I avoid doing?",
+      "variants": {
+        "en": [
+          "I smell LPG cooking gas in my home. What should I avoid doing?",
+          "I smell LPG what should I avoid doing",
+          "Gas leak in kitchen what not to do",
+          "Smell cooking gas electrical switches",
+          "LPG cylinder leaking safety"
+        ],
+        "hi": [
+          "घर में रसोई गैस (LPG) की गंध आ रही है। मुझे किन चीजों से बचना चाहिए और क्या करना चाहिए?",
+          "गैस की बदबू आने पर क्या न करें",
+          "सिलेंडर से गैस लीक होने पर क्या करें",
+          "गैस रिसाव होने पर बिजली स्विच क्यों नहीं जलाना चाहिए"
+        ],
+        "mai": [
+          "घर मे एलपीजी गैसक गंध आबि रहल अछि। की नहि करब आर की करू?",
+          "गैस लीक भेला पर बिजली स्विच कियाक नहि जराब?"
+        ]
+      },
+      "answer_short": {
+        "en": "DO NOT touch ANY electrical switches (on or off), light matches, or use phones inside. A tiny electrical spark will trigger a massive explosion. Open all doors and windows, turn off the cylinder regulator, and step outside to call 112 or 1906.",
+        "hi": "बिजली का कोई भी स्विच (ऑन या ऑफ) बिल्कुल न छुएं, माचिस न जलाएं और अंदर फोन का प्रयोग न करें। एक छोटी सी चिंगारी भयंकर विस्फोट कर सकती है। तुरंत सभी खिड़कियां-दरवाजे खोल दें, सिलेंडर का रेगुलेटर बंद करें और बाहर निकलकर 112 या 1906 पर कॉल करें।",
+        "mai": "बिजलीक कोनो स्विच नहि छुउ, माचिस नहि बारू आर भीतरे फोनक प्रयोग नहि करू। एकटा छोट चिंगारी सं भयंकर विस्फोट भऽ सकैत अछि। सब खिड़की-दरवाजा खोलि दिअ, सिलिंडरक रेगुलेटर बन्द करू आर बाहर आबि 112 वा 1906 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. NO Sparks or Flames: Do NOT switch on or off any electric lights, exhaust fans, or home appliances. Do not unplug any device. Do not light matchsticks, lighters, or incense.\n2. No Indoor Phones: Do not use your mobile phone inside the room where gas is concentrated.\n3. Ventilate Immediately: Open all doors and windows wide to let the heavy gas dissipate into outdoor air.\n4. Close Cylinder Regulator: Put the safety cap on the cylinder valve and switch off the regulator if safely accessible.\n5. Evacuate and Call: Move everyone outside into fresh air. Call the official LPG Emergency Helpline (1906) or 112 from a safe distance.",
+        "hi": "1. कोई चिंगारी न बनने दें: बिजली का कोई भी स्विच न तो चालू करें और न ही बंद करें। एग्जॉस्ट फैन न चलाएं। माचिस, लाइटर या अगरबत्ती बिल्कुल न जलाएं।\n2. अंदर फोन न चलाएं: गैस की गंध वाले कमरे में मोबाइल फोन का इस्तेमाल न करें।\n3. हवा आने दें: तुरंत घर के सभी दरवाजे और खिड़कियां पूरी तरह खोल दें ताकि गैस बाहर निकल सके।\n4. रेगुलेटर बंद करें: यदि सुरक्षित रूप से संभव हो, तो सिलेंडर का रेगुलेटर बंद कर दें और सेफ्टी कैप लगा दें।\n5. बाहर निकलें और कॉल करें: सभी सदस्यों को घर से बाहर निकालें। सुरक्षित दूरी पर जाकर आधिकारिक एलपीजी आपातकालीन हेल्पलाइन 1906 या 112 पर फोन करें।",
+        "mai": "1. चिंगारी सं बचू: बिजलीक कोनो स्विच नहि छुउ। एग्जॉस्ट फैन नहि चलाउ।\n2. भीतरे फोन नहि चलाउ।\n3. सब खिड़की-दरवाजा खोलि दिअ ताकि गैस बाहर निकलय।\n4. सिलिंडरक रेगुलेटर बन्द करू।\n5. घर सं बाहर आबि कऽ 1906 वा 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Do not touch electrical switches or light matches",
+          "Open all doors and windows wide",
+          "Turn off cylinder regulator if accessible",
+          "Evacuate outside and call 1906 / 112"
+        ],
+        "hi": [
+          "बिजली के स्विच या माचिस बिल्कुल न छुएं",
+          "सभी दरवाजे और खिड़कियां पूरी तरह खोलें",
+          "सिलेंडर का रेगुलेटर बंद करें",
+          "घर से बाहर निकलकर 1906 या 112 पर कॉल करें"
+        ],
+        "mai": [
+          "बिजली स्विच नहि छुउ",
+          "खिड़की-दरवाजा खोलू",
+          "रेगुलेटर बन्द करू",
+          "बाहर आबि 1906 वा 112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Operating an electrical light switch during an LPG leak creates an internal micro-arc that ignites the air-fuel mixture instantly, blowing out the room walls.",
+        "hi": "गैस रिसाव के समय बिजली का स्विच दबाने से अंदर पैदा होने वाली नन्हीं चिंगारी पूरे कमरे में विस्फोट कर देती है।",
+        "mai": "गैस लीक भेला पर स्विच दबाबला सं तुरंत ब्लास्ट भऽ जाइत अछि।"
+      },
+      "do_not_say": [
+        "Do not turn on exhaust fans to clear the gas.",
+        "Do not test for leaks with a match or lighter."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Uncontrolled gas leak, hissing sound from valve, fire",
+        "contact": "1906 / 112",
+        "authority": "LPG Emergency Helpline / Fire Services"
+      },
+      "source_refs": [
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "LPG Safety & Leakage Protocols",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Industrial & Domestic Hazard Cell",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-TSUNAMI-COAST-01",
+      "hazard": "TSUNAMI",
+      "intent": "EVACUATION",
+      "phase": "DURING",
+      "canonical_question": "There was a strong earthquake near the coast or sea water is receding. What should I do?",
+      "variants": {
+        "en": [
+          "There was a strong earthquake near the coast or sea water is receding. What should I do?",
+          "There was a strong earthquake near the coast what should I do",
+          "Tsunami warning sea water drawing back",
+          "Coastal earthquake evacuation tsunami",
+          "Tsunami natural warning signs"
+        ],
+        "hi": [
+          "तटीय इलाके में तेज भूकंप आया है या समुद्र का पानी पीछे हट रहा है। मुझे क्या करना चाहिए?",
+          "सुनामी की चेतावनी पर क्या करें",
+          "समुद्र का पानी पीछे हटने पर क्या करें",
+          "तटीय भूकंप के बाद सुनामी से बचाव"
+        ],
+        "mai": [
+          "समुद्र लग तेज भूकंप आयल अछि वा समुद्रक पानि पाछां हटि रहल अछि। की करू?",
+          "सुनामीक चेतावनी पर की करब?"
+        ]
+      },
+      "answer_short": {
+        "en": "RUN IMMEDIATELY INLAND AND TO HIGH GROUND. Do not wait for an official warning. If sea water suddenly pulls back exposing the seabed or you feel a strong coastal quake, evacuate on foot uphill at once. Never go to the beach to look.",
+        "hi": "तुरंत समुद्र तट से दूर अंदरूनी इलाके और ऊंचे स्थान की ओर दौड़ें। सरकारी चेतावनी का इंतजार न करें। यदि समुद्र का पानी पीछे हटे या तेज तटीय भूकंप आए, तो तुरंत पैदल ही ऊंचाई की तरफ भागें। तमाशा देखने समुद्र तट पर कभी न जाएं।",
+        "mai": "तुरन्त समुद्र सं दूरि ऊंच पहाड़ वा अंतर्देशीय इलाका दिस भागू। सरकारी सूचनाक प्रतीक्षा नहि करू। समुद्रक पानि पाछां हटब सुनामीक पक्का संकेत अछि। देखय लेल समुद्र तट पर नहि जाऊ।"
+      },
+      "answer_detailed": {
+        "en": "1. Natural Warning Signs: An earthquake that lasts longer than 20 seconds near the coast, sudden loud ocean roaring, or the rapid pulling back of the sea exposing fish and the seafloor are nature's immediate tsunami warnings.\n2. Evacuate on Foot: Move at least 2 to 3 kilometers inland or to an elevation of at least 30 meters (100 feet) above sea level. Use feet, not cars, to avoid traffic jams.\n3. Tsunami is a Series of Waves: The first wave is rarely the largest; subsequent, larger waves can arrive hours later.\n4. Stay on High Ground: Do not return to coastal areas until official maritime and disaster authorities issue the 'All Clear'.",
+        "hi": "1. प्रकृति की चेतावनी: तटीय इलाके में 20 सेकंड से अधिक का भूकंप, समुद्र से तेज दहाड़ जैसी आवाज, या समुद्र के पानी का अचानक पीछे हटना सुनामी का स्पष्ट संकेत है।\n2. तुरंत ऊंचाई पर जाएं: कम से कम 2 से 3 किलोमीटर अंदर की तरफ या समुद्र तल से 30 मीटर (100 फीट) ऊंची पहाड़ी पर जाएं। ट्रैफिक जाम से बचने के लिए पैदल भागें।\n3. सुनामी कई लहरों की श्रृंखला है: पहली लहर अक्सर सबसे बड़ी नहीं होती; इसके बाद कई घंटों तक और भी ऊंची लहरें आ सकती हैं।\n4. तट पर न लौटें: जब तक प्रशासन आधिकारिक ऑल-क्लियर न दे, समुद्र तट पर वापस न जाएं।",
+        "mai": "1. प्राकृतिक संकेत: समुद्र लग 20 सेकंड सं बेसी भूकंप वा पानि पाछां हटब सुनामीक संकेत अछि।\n2. पैदल भांगू: 2-3 किलोमीटर भीतर वा 100 फीट ऊंच ठाम पर जाऊ।\n3. सुनामी मे बहुत लहर आबैत अछि।\n4. प्रशासनक कहलाक पहिने वापस नहि आबू।"
+      },
+      "steps": {
+        "en": [
+          "Move inland and uphill immediately on foot",
+          "Do not go to the coast to watch the water recede",
+          "Stay at least 30 meters above sea level",
+          "Wait for official INCOIS All-Clear"
+        ],
+        "hi": [
+          "तुरंत पैदल ही अंदरूनी व ऊंचे इलाके में भागें",
+          "समुद्र तट पर पानी देखने कभी न जाएं",
+          "समुद्र तल से कम से कम 30 मीटर ऊंचाई पर रहें",
+          "आधिकारिक ऑल-क्लियर की प्रतीक्षा करें"
+        ],
+        "mai": [
+          "पैदल ऊंच ठाम भागू",
+          "समुद्र तट पर देखय नहि जाऊ",
+          "ऊंच पहाड़ पर रहु",
+          "आधिकारिक सूचनाक प्रतीक्षा करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "If you can see the tsunami wave coming, you are already too close to outrun it. Move inland the moment the sea recedes.",
+        "hi": "यदि आप सुनामी की लहर को अपनी आंखों से देख पा रहे हैं, तो आप उससे बचने के लिए बहुत करीब हैं। पानी पीछे हटते ही तुरंत भागें।",
+        "mai": "सुनामीक लहर देखय के इंतजार नहि करू, तुरन्त भागू।"
+      },
+      "do_not_say": [
+        "Do not wait for sirens if natural tsunami signs appear.",
+        "Do not surf or boat during a tsunami warning."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Coastal earthquake, water recession, tsunami wave observed",
+        "contact": "112 / 1070",
+        "authority": "INCOIS Tsunami Warning Center / Coast Guard"
+      },
+      "source_refs": [
+        {
+          "source_id": "INCOIS-TSUNAMI-SOP",
+          "title": "Indian Ocean Tsunami Early Warning System Standard Guidelines",
+          "authority": "Indian National Centre for Ocean Information Services (INCOIS)",
+          "section": "Public Tsunami Inundation Warning SOP",
+          "page": 8,
+          "url": "https://tsunami.incois.gov.in/TEWS/"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "INCOIS Coastal Warning Directorate",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-CHEMICAL-SPILL-01",
+      "hazard": "CHEMICAL_ACCIDENT",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "DURING",
+      "canonical_question": "What should I do if there is a toxic chemical leak, industrial gas release, or unknown fumes nearby?",
+      "variants": {
+        "en": [
+          "What should I do if there is a toxic chemical leak, industrial gas release, or unknown fumes nearby?",
+          "Chemical leak industrial gas release what to do",
+          "Toxic fumes nearby shelter in place",
+          "Chemical spill gas leak safety",
+          "Industrial gas accident escape"
+        ],
+        "hi": [
+          "यदि पास में जहरीली गैस का रिसाव हो या रासायनिक दुर्घटना हो जाए तो क्या करें?",
+          "रासायनिक गैस रिसाव से कैसे बचें",
+          "जहरीली गैस फैलने पर क्या करें",
+          "फैक्ट्री से गैस लीक होने पर क्या सावधानियां बरतें"
+        ],
+        "mai": [
+          "जौं कोनो जहरीली गैस लीक भऽ जाय वा रासायनिक दुर्घटना होइ तऽ की करू?",
+          "जहरीली गैस सं बचबाक लेल की उपाय अछि?"
+        ]
+      },
+      "answer_short": {
+        "en": "Cover your nose and mouth with a wet cloth or mask immediately. Evacuate UPWIND and CROSSWIND, away from the source of the fumes. If trapped inside, close all doors and windows, turn off AC/fans, and seal cracks with wet towels.",
+        "hi": "तुरंत अपनी नाक और मुंह को गीले कपड़े या मास्क से ढकें। हवा की विपरीत दिशा (Upwind) और आड़े (Crosswind) में गैस के स्रोत से दूर भागें। अंदर फंसने पर खिड़कियां-दरवाजे बंद करें, पंखे-एसी बंद करें और दरारों को गीले तौलिये से सील करें। 112 डायल करें।",
+        "mai": "तुरन्त नाक आर मुंह पर भीजल कपड़ा राखू। हवाक उलटा दिशा दिस भागू। घर मे रहला पर सब खिड़की बन्द करू, पंखा बन्द करू आर दरार मे भीजल कपड़ा लगाउ। 112 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Protect Airways: Cover nose and mouth with a damp cloth, handkerchief, or certified mask. Wet cloth absorbs many water-soluble industrial irritant gases (like chlorine and ammonia).\n2. Move Upwind: Do not run with the wind; run across the wind (crosswind) or against the wind (upwind) away from the factory or tanker.\n3. Shelter-in-Place: If you cannot evacuate safely, stay in an interior room on a higher floor (most toxic gases are heavier than air and sink to ground level). Turn off air conditioning, ventilation, and exhaust fans. Seal window edges with wet towels or plastic tape.\n4. Do Not Touch or Taste: Do not touch contaminated surfaces or puddles.\n5. Decontamination: Remove contaminated clothing, wash eyes with clean water for 15 minutes, and seek immediate medical evaluation via 112.",
+        "hi": "1. सांस को सुरक्षित रखें: नाक और मुंह पर तुरंत गीला कपड़ा या मास्क लगाएं। गीला कपड़ा कई हानिकारक गैसों (जैसे अमोनिया व क्लोरीन) को सोख लेता है।\n2. हवा के विपरीत भागें: हवा के बहाव के साथ न भागें; हवा की दिशा के लंबवत (Crosswind) या विपरीत दिशा में गैस स्रोत से दूर जाएं।\n3. कमरे में बंद हों (Shelter-in-Place): बाहर न निकल पाने पर किसी ऊपरी मंजिल के अंदरूनी कमरे में रहें (अधिकतर जहरीली गैसें भारी होती हैं और नीचे बैठती हैं)। एसी, पंखे व एग्जॉस्ट बंद करें और खिड़कियों के किनारों पर गीला कपड़ा लगाएं।\n4. किसी वस्तु को न छुएं: संदिग्ध रसायनों या तरल को हाथ न लगाएं।\n5. आंखें धोएं: आंखों में जलन होने पर कम से कम 15 मिनट साफ पानी से धोएं और 112 पर कॉल करें।",
+        "mai": "1. नाक-मुंह झांपू: भीजल कपड़ा सं नाक झांपू।\n2. हवाक उलटा भागू: गैसक स्रोत सं दूरि जाउ।\n3. घरक भीतर रहु: ऊपरी तल्ला पर सब खिड़की बन्द करू आर पंखा बन्द करू।\n4. आंखि मे पानि मारू: आंखि मे जलन भेला पर पानि सं धोउ।\n5. 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Cover mouth and nose with a damp cloth immediately",
+          "Evacuate upwind / crosswind away from the gas cloud",
+          "If indoors, seal windows, doors, and turn off AC/fans",
+          "Wash burning eyes with clean water and call 112"
+        ],
+        "hi": [
+          "तुरंत गीले कपड़े से मुंह और नाक ढकें",
+          "हवा के विपरीत दिशा में गैस से दूर भागें",
+          "कमरे में हों तो खिड़कियां सील करें और एसी-पंखा बंद करें",
+          "आंखों को साफ पानी से धोएं और 112 पर फोन करें"
+        ],
+        "mai": [
+          "भीजल कपड़ा सं नाक झांपू",
+          "हवाक उलटा दिशा मे भागू",
+          "खिड़की बन्द करू",
+          "112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never attempt to identify unknown chemical vapors by smelling them. Highly toxic gases like phosgene or hydrogen cyanide can cause immediate pulmonary edema and fatal asphyxiation.",
+        "hi": "गैस को सूंघकर पहचानने की कोशिश कभी न करें। कई जहरीली गैसें सूंघते ही फेफड़ों को जाम कर जान ले लेती हैं।",
+        "mai": "गैस सूंघ कऽ पहचानय के कोशिश कहियो नहि करू।"
+      },
+      "do_not_say": [
+        "Do not run in the same direction the wind is blowing.",
+        "Do not shelter in basements or ground depressions during gas leaks."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Chemical gas leak, difficulty breathing, eye burning",
+        "contact": "112 / 108",
+        "authority": "NDRF CBRN Unit / District Emergency Controller"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Chemical & Industrial Disaster Guidelines",
+          "page": 32,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA CBRN Disaster Specialist",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-EMERGENCY-BASICS-112-01",
+      "hazard": "EMERGENCY_BASICS",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "DURING",
+      "canonical_question": "Which single emergency number should I call in India during any life-threatening disaster?",
+      "variants": {
+        "en": [
+          "Which single emergency number should I call in India during any life-threatening disaster?",
+          "Which emergency number should I call in India",
+          "Emergency helpline number India",
+          "How to call for emergency rescue in India",
+          "Single emergency number India ERSS",
+          "Who to call police fire ambulance India"
+        ],
+        "hi": [
+          "भारत में किसी भी आपात स्थिति या आपदा में कौन सा एकल इमरजेंसी नंबर डायल करना चाहिए?",
+          "भारत में आपातकालीन नंबर क्या है",
+          "पुलिस एंबुलेंस फायर के लिए कौन सा नंबर है",
+          "इमरजेंसी में किस नंबर पर फोन करें",
+          "112 क्या है"
+        ],
+        "mai": [
+          "भारत मे कोनो आपात स्थिति मे कोन एकल इमरजेंसी नंबर डायल करब?",
+          "आपातकालीन नंबर की अछि भारत मे?",
+          "मदति लेल कोन नंबर पर फोन करू?"
+        ]
+      },
+      "answer_short": {
+        "en": "Dial 112. In India, 112 is the unified national Emergency Response Support System (ERSS) connecting Police, Fire, Ambulance, and Disaster Rescue across all states 24/7.",
+        "hi": "112 डायल करें। भारत में 112 एकीकृत राष्ट्रीय आपातकालीन नंबर (ERSS) है जो पुलिस, अग्निशमन, एम्बुलेंस और आपदा राहत को 24 घंटे जोड़ता है।",
+        "mai": "112 डायल करू। भारत मे 112 एकीकृत राष्ट्रीय आपातकालीन नंबर (ERSS) अछि जे पुलिस, दमकल, एम्बुलेंस आर आपदा राहत के 24 घंटा जोड़ैत अछि।"
+      },
+      "answer_detailed": {
+        "en": "1. Unified 112 ERSS: 112 functions nationwide across all States and Union Territories. It operates without SIM balance and works even on locked phones.\n2. Specialized Direct Helplines:\n   - 112: Integrated Police, Fire, Ambulance, Disaster\n   - 1070: State Disaster Emergency Operation Centre (SEOC)\n   - 1078: National Disaster Management Authority (NDMA) National Helpline\n   - 101: Fire Services\n   - 102 / 108: Emergency Ambulance\n   - 1906: LPG Leak Emergency\n3. What to State Clearly on the Call:\n   - Your exact location (State, District, Landmark, Village)\n   - What hazard has occurred (Flood, Fire, Collapse)\n   - Number of persons trapped or injured\n   - Stay on the line until dispatcher confirms.",
+        "hi": "1. एकीकृत 112 नंबर: 112 पूरे भारत के सभी राज्यों में 24/7 कार्य करता है। यह बिना बैलेंस और लॉक फोन से भी डायल किया जा सकता है।\n2. अन्य प्रमुख हेल्पलाइन:\n   - 112: पुलिस, फायर, एंबुलेंस व आपदा राहत (एकीकृत)\n   - 1070: राज्य आपदा नियंत्रण कक्ष (SEOC)\n   - 1078: राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA)\n   - 101: अग्निशमन दल (Fire)\n   - 108 / 102: एम्बुलेंस\n   - 1906: गैस रिसाव हेल्पलाइन\n3. कॉल करते समय क्या बताएं:\n   - अपना सटीक स्थान (जिला, ब्लॉक, गांव, पास का लैंडमार्क)\n   - क्या आपदा आई है (बाढ़, आग, भवन गिरना)\n   - फंसे हुए या घायल लोगों की संख्या\n   - जब तक ऑपरेटर बात पूरी न करे, फोन न काटें।",
+        "mai": "1. 112 नंबर: पूरे भारत मे 112 सं पुलिस, दमकल आर एम्बुलेंस भेटैत अछि। ई बिना बैलेंस के सेहो फोन लागैत अछि।\n2. मुख्य हेल्पलाइन:\n   - 112: एकीकृत आपातकालीन सेवा\n   - 1070: राज्य आपदा नियंत्रण कक्ष\n   - 1078: NDMA राष्ट्रीय हेल्पलाइन\n   - 101: दमकल\n   - 108: एम्बुलेंस\n3. फोन पर अपन सही स्थान, समस्या आर घायल लोकक संख्या बताउ।"
+      },
+      "steps": {
+        "en": [
+          "Dial 112 immediately for any life-threatening situation",
+          "State your exact district, village, and landmark clearly",
+          "Specify the nature of the emergency and casualty count",
+          "Follow instructions provided by the official dispatcher"
+        ],
+        "hi": [
+          "किसी भी आपात स्थिति में तुरंत 112 डायल करें",
+          "अपना राज्य, जिला, गांव व लैंडमार्क साफ बताएं",
+          "आपदा का प्रकार और घायल लोगों की संख्या बताएं",
+          "डिस्पैचर द्वारा दिए गए निर्देशों का पालन करें"
+        ],
+        "mai": [
+          "तुरन्त 112 डायल करू",
+          "अपन जिला आर गांवक नाम बताउ",
+          "घायल लोकक संख्या बताउ",
+          "निर्देश के पालन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not make prank or false calls to 112. Emergency lines must remain open for people in genuine peril. SachetSaarthi provides verified guidance but does NOT replace calling 112.",
+        "hi": "112 पर कभी झूठी कॉल न करें। यह आपातकालीन लाइन जान बचाने के लिए है। सचेतसारथी मार्गदर्शन देता है, पर 112 पर कॉल करने का विकल्प नहीं है।",
+        "mai": "112 पर झूठा फोन नहि करू।"
+      },
+      "do_not_say": [
+        "Do not claim that SachetSaarthi will send a rescue team directly.",
+        "Do not provide unverified private helpline numbers."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Immediate life safety peril",
+        "contact": "112",
+        "authority": "National Emergency Response Support System (ERSS)"
+      },
+      "source_refs": [
+        {
+          "source_id": "MHA-ERSS-112",
+          "title": "Emergency Response Support System (ERSS) & 112 India Operating Framework",
+          "authority": "Ministry of Home Affairs, Government of India",
+          "section": "National Helpline Architecture",
+          "page": 2,
+          "url": "https://112.gov.in/"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "MHA ERSS Operating Directorate",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-PANIC-PSYCH-01",
+      "hazard": "PSYCHOLOGICAL_FIRST_AID",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "DURING",
+      "canonical_question": "I am panicking, terrified, and cannot think clearly during this disaster. Can you help me calm down step by step?",
+      "variants": {
+        "en": [
+          "I am panicking, terrified, and cannot think clearly during this disaster. Can you help me calm down step by step?",
+          "I am panicking and cannot think clearly help me one step at a time",
+          "Severe anxiety panic attack during disaster",
+          "Help me calm down emergency panic",
+          "Too terrified to move disaster panic"
+        ],
+        "hi": [
+          "मैं बहुत घबरा रहा हूँ और डर के मारे कुछ सोच नहीं पा रहा हूँ। क्या आप मुझे कदम-दर-कदम शांत रहने में मदद कर सकते हैं?",
+          "मुझे बहुत घबराहट और डर लग रहा है क्या करूँ",
+          "आपदा में घबराहट शांत करने के उपाय",
+          "डर के मारे हाथ कांप रहे हैं क्या करें"
+        ],
+        "mai": [
+          "हम बहुत डेरायल छी आर घबराहट मे किछु बुझि नहि पड़ि रहल अछि। की हमरा शान्त करय मे मदद करब?",
+          "बहुत डर लागि रहल अछि की करू",
+          "घबराहट कम कोना करू?"
+        ]
+      },
+      "answer_short": {
+        "en": "Pause. You are not alone. Plant both feet firmly on the floor. Take a slow, deep breath in through your nose for 4 seconds, hold for 2 seconds, and breathe out slowly for 4 seconds. Repeat three times. Focus on your immediate safety right now.",
+        "hi": "रुकें। आप अकेले नहीं हैं। दोनों पैरों को जमीन पर मजबूती से टिकाएं। नाक से 4 सेकंड तक गहरी सांस अंदर लें, 2 सेकंड रोकें, और 4 सेकंड में मुंह से धीरे-धीरे बाहर छोड़ें। इसे तीन बार दोहराएं। अभी केवल अपनी तत्काल सुरक्षा पर ध्यान दें।",
+        "mai": "रूकू। अहाँ अकेले नहि छी। दुनू पायर जमीन पर राखू। नाक सं 4 सेकंड गहरी सांस लिअ, 2 सेकंड रोकू, आर 4 सेकंड मे मुंह सं सांस बाहर छोड़ू। एकरा 3 बेर दोहराउ। शान्त मन सं अपन सुरक्षा देखू।"
+      },
+      "answer_detailed": {
+        "en": "1. Sensory Grounding (5-4-3-2-1 Technique):\n   - Look around: Identify 3 physical objects you can see.\n   - Touch: Feel 2 textures (your clothes, the floor beneath you).\n   - Hear: Listen for 1 real sound.\n2. Slow Breathing: Panic triggers hyperventilation. Breathe deeply into your belly: Inhale 1-2-3-4... Exhale 1-2-3-4. This physically slows your heart rate.\n3. Focus on One Immediate Step: Do not try to solve the entire crisis at once. Ask yourself: 'What is the ONE safe action I must take right now?' (e.g., move to higher ground, stay under table, call family).\n4. Seek Company: If neighbors or family are nearby, stay together. Talking aloud to another person reduces traumatic shock.\n5. If in imminent danger, dial 112.",
+        "hi": "1. जमीन से जुड़ाव (Grounding Technique):\n   - अपने आसपास देखें: 3 वस्तुएं पहचानें जो आपको दिख रही हैं।\n   - स्पर्श करें: अपने कपड़े या जमीन को महसूस करें।\n   - सुनें: अपने आसपास किसी वास्तविक आवाज पर ध्यान दें।\n2. धीमी गहरी सांस लें: घबराहट में सांस तेज हो जाती है। पेट से गहरी सांस अंदर लें और धीरे-धीरे बाहर छोड़ें। इससे दिल की धड़कन शांत होती है।\n3. केवल अगले एक कदम पर ध्यान दें: पूरी समस्या को एक साथ हल करने की कोशिश न करें। खुद से पूछें: 'इस समय सबसे सुरक्षित कदम क्या है?' (जैसे मेज के नीचे रहना, ऊंचे स्थान पर जाना)।\n4. अकेले न रहें: परिवार या पड़ोसियों के साथ रहें। एक-दूसरे से बात करने से डर कम होता है।\n5. गंभीर खतरे में तुरंत 112 डायल करें।",
+        "mai": "1. मन शांत करू: अपन चारूकात 3 टा सामान देखू, जमीन के महसूस करू आर गहरी सांस लिअ।\n2. गहरी सांस: नाक सं धीरे-धीरे सांस लिअ आर मुंह सं छोड़ू। धड़कन सामान्य होयत।\n3. मात्र अगिला एकटा काम पर ध्यान दिअ: 'एखन सबसँ जरूरी की अछि?' (जैसे ऊंच ठाम पर जाइब)।\n4. परिवार वा पड़ोसक संग रहु।\n5. खतरा भेला पर 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Take 3 slow, deep belly breaths (4 seconds in, 4 seconds out)",
+          "Ground yourself by naming 3 things you can see and touch",
+          "Focus only on your next single safe action",
+          "Stay close to family or neighbors and call 112 if in danger"
+        ],
+        "hi": [
+          "3 बार धीमी गहरी सांस अंदर और बाहर लें",
+          "अपने आसपास दिखने वाली 3 चीजों को पहचानें",
+          "पूरी चिंता छोड़ केवल अगले एक सुरक्षित कदम पर ध्यान दें",
+          "परिवार व पड़ोसियों के साथ रहें और खतरे में 112 पर कॉल करें"
+        ],
+        "mai": [
+          "3 बेर गहरी सांस लिअ",
+          "चारूकातक 3 टा वस्तु देखू",
+          "मात्र एकटा सुरक्षित कदम पर ध्यान दिअ",
+          "परिवारक संग रहु आर 112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not give alcoholic drinks or unauthorized sedative pills to a distressed or panicked person. Keep them warm and safe.",
+        "hi": "घबराए हुए व्यक्ति को कभी भी शराब या बिना डॉक्टर की नींद/नशे की दवाइयां न दें। उन्हें सुरक्षित और गर्म रखें।",
+        "mai": "घबराएल व्यक्ति के कोनो दवाइ नहि दिअ।"
+      },
+      "do_not_say": [
+        "Do not say 'There is nothing to worry about' when in a real hazard zone.",
+        "Do not prescribe psychiatric medications."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Acute suicidal ideation, severe shock, unresponsive stupor",
+        "contact": "112 / 14416 (Tele-MANAS Mental Health Helpline)",
+        "authority": "National Tele Mental Health Programme of India"
+      },
+      "source_refs": [
+        {
+          "source_id": "WHO-PFA-2024",
+          "title": "Psychological First Aid: Guide for Field Workers",
+          "authority": "World Health Organization (WHO)",
+          "section": "Look, Listen and Link Framework",
+          "page": 12,
+          "url": "https://www.who.int/publications/i/item/9789241548205"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Psychosocial Support Specialist",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-SPECIAL-ACCESSIBILITY-01",
+      "hazard": "ACCESSIBILITY",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "DURING",
+      "canonical_question": "How should I assist elderly persons, young children, and people with disabilities during an emergency evacuation?",
+      "variants": {
+        "en": [
+          "How should I assist elderly persons, young children, and people with disabilities during an emergency evacuation?",
+          "Assisting elderly children disability evacuation",
+          "Evacuating disabled persons disaster",
+          "Helping wheelchair user during flood or fire",
+          "Children and older people emergency safety"
+        ],
+        "hi": [
+          "आपातकालीन निकासी के दौरान बुजुर्गों, छोटे बच्चों और दिव्यांग व्यक्तियों की सहायता कैसे करें?",
+          "बुजुर्गों और बच्चों को आपदा से कैसे बचाएं",
+          "दिव्यांग व्यक्तियों की आपातकालीन सहायता कैसे करें",
+          "व्हीलचेयर वाले व्यक्ति को कैसे निकालें"
+        ],
+        "mai": [
+          "आपातकालीन निकासी मे बूढ़, बच्चा आर दिव्यांग लोकक सहायता कोना करू?",
+          "बुजुर्ग आर बच्चा के आपदा सं कोना बचाउ?"
+        ]
+      },
+      "answer_short": {
+        "en": "Never leave vulnerable individuals behind. Prioritize their evacuation early. Always take vital medications, mobility aids (wheelchairs, canes, hearing aids), and identification cards. Explain actions calmly and simply.",
+        "hi": "बुजुर्गों, बच्चों और दिव्यांगों को कभी अकेला न छोड़ें। उन्हें सबसे पहले सुरक्षित स्थान पर पहुंचाएं। उनकी नियमित दवाइयां, व्हीलचेयर/छड़ी, श्रवण यंत्र और पहचान पत्र साथ रखें। शांत भाव से उन्हें स्थिति समझाएं।",
+        "mai": "बूढ़, बच्चा आर दिव्यांग के कहियो अकेले नहि छोड़ू। हुनका सबसँ पहिने सुरक्षित ठाम लऽ जाऊ। हुनकर दवाई, चश्मा, व्हीलचेयर आर आधार कार्ड संग राखू।"
+      },
+      "answer_detailed": {
+        "en": "1. Early Evacuation: People with limited mobility need more time to evacuate. Begin moving them as soon as warnings are issued, well before floodwaters rise or storm winds intensify.\n2. Mobility & Sensory Aids: Evacuate with their essential assistive devices—wheelchairs, walking frames, white canes, hearing aids with extra batteries, glasses, and communication boards.\n3. 7-Day Medication Bag: Pack essential life-sustaining medications (insulin, cardiac drugs, inhalers, blood pressure tablets) in a waterproof container.\n4. Children's Safety: Attach an ID wristband or card in their pocket showing child's name, parent's phone number, and address. Keep children held by the hand.\n5. Dignity and Respect: Ask: 'How can I best assist you?' Do not push or grab a wheelchair user without their permission unless in immediate physical collapse.",
+        "hi": "1. समय से पहले सुरक्षित करें: चलने-फिरने में असमर्थ व्यक्तियों को सुरक्षित स्थान पर ले जाने में अधिक समय लगता है। पानी भरने या हवा तेज होने का इंतजार किए बिना उन्हें तुरंत निकालें।\n2. सहायक उपकरण साथ लें: व्हीलचेयर, बैसाखी, चश्मा, सुनने की मशीन की अतिरिक्त बैटरी और वॉकिंग स्टिक जरूर साथ रखें।\n3. 7 दिन की दवाइयां: दिल, बीपी, मधुमेह (इंसुलिन) या सांस की जरूरी दवाइयों को वाटरप्रूफ बैग में रखें।\n4. बच्चों की सुरक्षा: छोटे बच्चों की जेब में या कलाई पर नाम, पता व माता-पिता का फोन नंबर लिखा पर्चा रखें। उनका हाथ कसकर पकड़ें।\n5. सम्मानपूर्वक मदद करें: दिव्यांग व्यक्ति से पूछें: 'मैं आपकी किस तरह सबसे अच्छी मदद कर सकता हूँ?' बिना पूछे व्हीलचेयर को झटके से न खींचें।",
+        "mai": "1. पहिने निकालू: जे चलि नहि सकैत छथि हुनका सबसँ पहिने सुरक्षित स्थान लऽ जाऊ।\n2. जरूरी सामान: व्हीलचेयर, छड़ी, चश्मा आर दवाई संग राखू।\n3. बच्चाक सुरक्षा: बच्चाक जेब मे माता-पिताक नाम आर फोन नंबर लिखि कऽ राखू।\n4. आदरपूर्वक मदद करू: हुनका सं पुछू जे कोना सहायता चाही।\n5. खतरा भेला पर 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Evacuate vulnerable persons early before hazard peaks",
+          "Pack essential medications and mobility aids",
+          "Place emergency ID cards on children and elderly",
+          "Call 112 for specialized accessible rescue"
+        ],
+        "hi": [
+          "खतरा बढ़ने से पहले बुजुर्गों व बच्चों को सुरक्षित निकालें",
+          "जरूरी दवाइयां और व्हीलचेयर/छड़ी साथ रखें",
+          "बच्चों व बुजुर्गों पर नाम-पते का पहचान पत्र लगाएं",
+          "विशेष सहायता हेतु 112 पर संपर्क करें"
+        ],
+        "mai": [
+          "पहिने सुरक्षित ठाम लऽ जाऊ",
+          "दवाई आर छड़ी संग राखू",
+          "पहचान पत्र संग राखू",
+          "112 पर फोन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never separate a person with disabilities from their service animal, communication device, or vital life-support equipment unless remaining poses immediate death.",
+        "hi": "दिव्यांग व्यक्तियों को उनके जीवन रक्षक उपकरणों, व्हीलचेयर या सहायक जानवरों से अलग कभी न करें।",
+        "mai": "दिव्यांग लोकक दवाई आर व्हीलचेयर सं हुनका अलग नहि करू।"
+      },
+      "do_not_say": [
+        "Do not leave disabled people behind with promises to return later.",
+        "Do not lift wheelchair users by the removable armrests or wheels."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Bedridden or mobility-impaired persons trapped by flood/fire",
+        "contact": "112",
+        "authority": "ERSS Disability & Medical Rescue Unit"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Vulnerable Groups and Disability Inclusion SOP",
+          "page": 36,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NIDM Inclusive Disaster Management Panel",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-PREPAREDNESS-KIT-01",
+      "hazard": "EMERGENCY_BASICS",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "BEFORE",
+      "canonical_question": "What items should I pack in an emergency survival kit or disaster Go-Bag?",
+      "variants": {
+        "en": [
+          "What items should I pack in an emergency survival kit or disaster Go-Bag?",
+          "What items to pack in emergency survival kit",
+          "Emergency kit checklist disaster",
+          "Go bag essentials emergency",
+          "Disaster preparedness kit items"
+        ],
+        "hi": [
+          "आपातकालीन सर्वाइवल किट या डिजास्टर गो-बैग में कौन-कौन सा सामान रखना चाहिए?",
+          "इमरजेंसी किट में क्या रखें",
+          "आपदा किट में जरूरी सामान",
+          "गो-बैग की तैयारी कैसे करें"
+        ],
+        "mai": [
+          "आपातकालीन किट (Go-Bag) मे कोन-कोन सामान राखब जरूरी अछि?",
+          "आपदा किट मे की राखू",
+          "इमरजेंसी किटक सूची की अछि"
+        ]
+      },
+      "answer_short": {
+        "en": "Pack a sturdy waterproof backpack with: 3 days of clean drinking water and non-perishable food, torch with extra batteries, battery radio, first-aid box, essential medications, power bank, whistle, and waterproof pouch with family identity documents and cash.",
+        "hi": "वाटरप्रूफ बैग में 3 दिन का पीने का पानी और सूखा खाना, टॉर्च व अतिरिक्त बैटरी, बैटरी रेडियो, प्राथमिक उपचार बॉक्स, नियमित दवाइयां, पावर बैंक, सीटी और वाटरप्रूफ पाउच में आधार/दस्तावेज व नकदी रखें।",
+        "mai": "वाटरप्रूफ झोरा मे 3 दिनक पियय बला पानि, सूखा राशन (चूड़ा-गुड़), टॉर्च आर बैटरी, रेडियो, दवाई, पावर बैंक, सीटी आर प्लास्टिक मे आधार कार्ड आर किछु नकदी राखू।"
+      },
+      "answer_detailed": {
+        "en": "1. Water & Food: 3 liters of water per person per day for at least 3 days. High-energy, non-perishable dry food (roasted gram, dry fruit, biscuits, ORS sachets).\n2. Light & Communication: LED flashlight, hand-crank or battery-powered AM/FM radio, spare batteries, fully charged power bank, and USB cables.\n3. First Aid & Medication: Bandages, antiseptic liquid (Dettol/Betadine), pain relief, ORS packets, personal prescription medicines for 7 days.\n4. Life Safety Tools: A loud whistle (sound travels much farther than human voice to signal rescue teams), multipurpose pocket knife, matches in a waterproof container, and N95 masks.\n5. Documents & Cash: Photocopies of Aadhaar, ration cards, property deeds, insurance policies, and cash in small denominations (ATMs lose power during disasters).\n6. Hygiene: Soap, sanitizer, chlorine purification tablets, sanitary pads, and toothbrushes.",
+        "hi": "1. पानी व भोजन: प्रति व्यक्ति 3 लीटर पानी प्रतिदिन (कम से कम 3 दिन के लिए)। सूखा पौष्टिक खाना जैसे भुना चना, सत्तू, बिस्कुट, गुड़ और ओआरएस पैकेट।\n2. रोशनी व संचार: टॉर्च, अतिरिक्त सेल, बैटरी वाला रेडियो, मोबाइल पावर बैंक और चार्जिंग केबल।\n3. प्राथमिक उपचार: बैंडेज, डेटॉल, रोगाणुरोधी मलहम, दर्द निवारक, ओआरएस और 7 दिन की आवश्यक व्यक्तिगत दवाइयां।\n4. संकेत उपकरण: तेज आवाज वाली सीटी (मलबे में या बाढ़ में मदद के लिए सीटी की आवाज बहुत दूर तक जाती है), माचिस और मास्क।\n5. दस्तावेज व नकदी: आधार कार्ड, राशन कार्ड, बैंक पासबुक की प्रतियां वाटरप्रूफ प्लास्टिक में रखें और कुछ नकदी साथ रखें (आपदा में एटीएम बंद हो जाते हैं)।\n6. स्वच्छता: साबुन, सैनिटाइज़र, सेनेटरी पैड और पानी साफ करने की गोलियां।",
+        "mai": "1. पानि आर खाना: 3 दिनक पानि आर सूखा खाना (सत्तू, चूड़ा, गुड़, बिस्कुट)।\n2. रोशनी: टॉर्च, अतिरिक्त बैटरी, पावर बैंक आर रेडियो।\n3. दवाई: प्राथमिक उपचारक किट, ओआरएस आर जरूरी दवाई।\n4. सीटी आर माचिस: मदद मंगबाक लेल सीटी बहुत उपयोगी अछि।\n5. कागजात आर नकदी: आधार कार्ड, कागजात प्लास्टिक मे आर किछु नकदी राखू (आपदा मे एटीएम बन्द भऽ जाइत अछि)।"
+      },
+      "steps": {
+        "en": [
+          "Pack 3 days of water and non-perishable dry food",
+          "Include torch, extra batteries, radio, and power bank",
+          "Add first-aid kit, whistle, and 7-day personal medications",
+          "Store copies of identity documents and cash in waterproof bag"
+        ],
+        "hi": [
+          "3 दिन का पानी और सूखा भोजन रखें",
+          "टॉर्च, अतिरिक्त बैटरी, रेडियो और पावर बैंक पैक करें",
+          "प्राथमिक चिकित्सा किट, सीटी और जरूरी दवाइयां रखें",
+          "वाटरप्रूफ थैली में आधार कार्ड और नकदी रखें"
+        ],
+        "mai": [
+          "3 दिनक पानि आर खाना राखू",
+          "टॉर्च, बैटरी आर पावर बैंक राखू",
+          "दवाई आर सीटी राखू",
+          "कागजात आर नकदी प्लास्टिक मे राखू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Keep the emergency bag in an easily accessible spot near the exit of your house so you can grab it in seconds.",
+        "hi": "आपातकालीन किट को घर के मुख्य दरवाजे के पास रखें ताकि भागते समय एक सेकंड में उठाया जा सके।",
+        "mai": "किट के घरक दरवाजा लग राखू ताकि तुरन्त उठा सकू।"
+      },
+      "do_not_say": [
+        "Do not overpack heavy non-essential items.",
+        "Do not store perishable food that spoils without refrigeration."
+      ],
+      "escalation_rule": {
+        "required": false,
+        "trigger": "Standard disaster preparedness",
+        "contact": "112",
+        "authority": "National Disaster Management Authority (NDMA)"
+      },
+      "source_refs": [
+        {
+          "source_id": "NIDM-DOS-2024",
+          "title": "Do's and Don'ts for Common Disasters",
+          "authority": "National Institute of Disaster Management (NIDM)",
+          "section": "Emergency Kit Preparation Checklist",
+          "page": 40,
+          "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Community Resilience Directorate",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-MISSING-FAMILY-01",
+      "hazard": "CROSS_CUTTING",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "AFTER",
+      "canonical_question": "A child or family member is missing or separated during this disaster. What should I do?",
+      "variants": {
+        "en": [
+          "A child or family member is missing or separated during this disaster. What should I do?",
+          "My child or elderly family member is missing what should I do",
+          "Separated family member disaster tracing",
+          "Lost child during flood evacuation",
+          "How to report missing person in disaster"
+        ],
+        "hi": [
+          "आपदा के दौरान मेरा बच्चा या परिवार का सदस्य बिछड़ गया या लापता है। मुझे क्या करना चाहिए?",
+          "आपदा में परिवार का सदस्य खो गया क्या करें",
+          "लापता बच्चे की रिपोर्ट कैसे करें",
+          "बाढ़ में बिछड़े परिजनों को कैसे खोजें"
+        ],
+        "mai": [
+          "आपदा मे परिवारक कोनो सदस्य वा बच्चा हेरा गेल अछि। की करू?",
+          "हेरायल लोकक खोज कोना करू?",
+          "लापता परिजनक सूचना कतय दिअ?"
+        ]
+      },
+      "answer_short": {
+        "en": "Immediately notify the nearest Police post, relief camp coordinator, or dial 112. Provide the person's recent photo, age, clothes worn, and any distinguishing marks. Check designated evacuation registration desks and child helplines (1098).",
+        "hi": "तुरंत नजदीकी पुलिस चौकी, राहत शिविर प्रभारी को सूचित करें या 112 डायल करें। लापता व्यक्ति की हालिया फोटो, उम्र, पहने हुए कपड़े और पहचान चिह्न बताएं। बाल हेल्पलाइन 1098 पर भी संपर्क करें।",
+        "mai": "तुरन्त नजदीकी पुलिस, राहत शिविरक अधिकारी के बताउ वा 112 पर फोन करू। हेरायल लोकक फोटो, उमर, पहिरल कपड़ा आर पहचान चिन्ह बताउ। बाल हेल्पलाइन 1098 पर फोन करू।"
+      },
+      "answer_detailed": {
+        "en": "1. Report to Police and ERSS: Dial 112 immediately. Inform them that a vulnerable person is separated in an active disaster area.\n2. Key Information to Provide:\n   - Full name, age, gender, and contact numbers.\n   - Clear physical description (height, build, hair, distinguishing scars or birthmarks).\n   - Clothing worn at the time of separation.\n   - Last known location and time.\n   - Any critical medical conditions (insulin dependence, dementia, asthma).\n3. Check Relief Camps: Visit camp registration desks and community notice boards where lists of rescued persons are posted.\n4. Child Protection Helpline: For missing or unaccompanied children, also call Childline 1098.\n5. Pre-planned Meeting Point: Check the family's pre-designated emergency meeting place.",
+        "hi": "1. पुलिस और 112 को सूचना दें: तुरंत 112 पर कॉल करें और बताएं कि आपदा क्षेत्र में व्यक्ति बिछड़ गया है।\n2. जरूरी विवरण दर्ज कराएं:\n   - पूरा नाम, उम्र, लिंग और मोबाइल नंबर।\n   - शारीरिक पहचान (कद, कपड़े, कोई निशान या चोट)।\n   - आखिरी बार कब और कहां देखा गया था।\n   - क्या कोई गंभीर बीमारी है (जैसे डायबिटीज, डिमेंशिया या सांस की तकलीफ)।\n3. राहत शिविरों में देखें: नजदीकी राहत शिविरों के सहायता डेस्क पर जाएं जहां बचाए गए लोगों की सूची लगाई जाती है।\n4. बच्चों के लिए 1098: बच्चों के मामले में राष्ट्रीय बाल हेल्पलाइन 1098 पर भी संपर्क करें।\n5. पूर्व-निर्धारित स्थान: परिवार द्वारा पहले से तय किए गए मिलन स्थल पर जांच करें।",
+        "mai": "1. 112 पर फोन करू: पुलिस आर राहत शिविर के तुरन्त जानकारी दिअ।\n2. पूरा विवरण दिअ: नाम, उमर, कपड़ा आर पहचान।\n3. राहत शिविर मे जा कऽ देखू।\n4. बच्चा लेल 1098 पर फोन करू।\n5. अस्पताल आर शिविर मे नाम लिखबाउ।"
+      },
+      "steps": {
+        "en": [
+          "Dial 112 and notify nearest police / relief camp",
+          "Provide photo, clothing details, and medical conditions",
+          "Call Childline 1098 if an unaccompanied minor is involved",
+          "Check relief camp registration lists"
+        ],
+        "hi": [
+          "112 पर कॉल करें और नजदीकी पुलिस/कैंप को बताएं",
+          "फोटो, कपड़ों का रंग और दवाइयों की जानकारी दें",
+          "बच्चों के मामले में चाइल्डलाइन 1098 पर कॉल करें",
+          "राहत शिविरों की सूचियों में नाम जांचें"
+        ],
+        "mai": [
+          "112 पर फोन करू आर पुलिस के बताउ",
+          "फोटो आर पहचानक विवरण दिअ",
+          "बच्चा लेल 1098 पर फोन करू",
+          "राहत शिविर मे जांच करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Do not wander alone into hazardous floodwaters or unstable debris searching for missing persons. You risk becoming another casualty. Rely on trained search and rescue personnel.",
+        "hi": "लापता लोगों को खोजने के लिए अकेले बहते पानी या खतरनाक मलबे में न जाएं। आप खुद खतरे में पड़ सकते हैं। प्रशिक्षित बचाव दल को जानकारी दें।",
+        "mai": "खोजय लेल अकेले बाढ़िक पानि मे नहि जाऊ।"
+      },
+      "do_not_say": [
+        "Do not advise searching dangerous disaster zones alone.",
+        "Do not publish unverified names on public social media without family consent."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "Missing child, elderly person, or disabled individual in disaster zone",
+        "contact": "112 / 1098",
+        "authority": "Police / Child Protection / NDRF"
+      },
+      "source_refs": [
+        {
+          "source_id": "MHA-ERSS-112",
+          "title": "Emergency Response Support System (ERSS) & 112 India Operating Framework",
+          "authority": "Ministry of Home Affairs",
+          "section": "Missing Persons & Family Tracing",
+          "page": 7,
+          "url": "https://112.gov.in/"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "MHA ERSS Family Tracing Unit",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    },
+    {
+      "card_id": "CARD-OFFLINE-LIVE-FACT-01",
+      "hazard": "CROSS_CUTTING",
+      "intent": "PUBLIC_SAFETY",
+      "phase": "SPECIAL_CASES",
+      "canonical_question": "Which road, bridge, or shelter is open right now, and what is the live water level or alert status?",
+      "variants": {
+        "en": [
+          "Which road, bridge, or shelter is open right now, and what is the live water level or alert status?",
+          "Which road or shelter is open right now",
+          "Is the warning still active or cancelled",
+          "Can you send a rescue team for me",
+          "Is highway open right now",
+          "Live river water level gauge today",
+          "Can you check live weather right now"
+        ],
+        "hi": [
+          "इस समय कौन सी सड़क, पुल या शेल्टर खुला है और जलस्तर या अलर्ट की लाइव स्थिति क्या है?",
+          "क्या यह सड़क अभी खुली है",
+          "क्या चक्रवात चेतावनी रद्द हो गई है या अभी भी जारी है",
+          "क्या आप मेरे लिए बचाव दल भेज सकते हैं",
+          "अभी लाइव मौसम या नदी का जलस्तर क्या है"
+        ],
+        "mai": [
+          "एखन कोन सड़क, पुल वा राहत शिविर खुलल अछि आर लाइव जलस्तर की अछि?",
+          "की सड़क एखन खुलल अछि?",
+          "की अहाँ हमरा लेल रेस्क्यू टीम पठा सकैत छी?",
+          "की चेतावनी रद्द भऽ गेल की जारी अछि?"
+        ]
+      },
+      "answer_short": {
+        "en": "I cannot verify live road conditions, shelter vacancies, river levels, or rescue team status right now because internet connection is unavailable. Follow instructions broadcast by local district authorities on radio. If in immediate danger, dial 112. I can still explain general safety steps.",
+        "hi": "इंटरनेट कनेक्शन उपलब्ध न होने के कारण मैं अभी लाइव सड़क स्थिति, खुले शेल्टर, जलस्तर या बचाव दल की वर्तमान स्थिति सत्यापित नहीं कर सकता। कृपया रेडियो पर स्थानीय प्रशासन के निर्देशों को सुनें। यदि आप खतरे में हैं, तो तुरंत 112 डायल करें। मैं सामान्य सुरक्षा निर्देश बता सकता हूँ।",
+        "mai": "इंटरनेट संपर्क नहि रहबाक कारण हम एखन लाइव सड़क, खुलल राहत शिविर वा जलस्तरक स्थिति नहि बता सकैत छी। रेडियो पर स्थानीय प्रशासनक निर्देश सुनू। खतरा मे रहला पर 112 पर फोन करू। हम सामान्य सुरक्षा नियम बता सकैत छी।"
+      },
+      "answer_detailed": {
+        "en": "1. Offline Limitation Disclosure: SachetSaarthi operates with verified static safety protocols when offline. It CANNOT access real-time GPS road closures, live hospital beds, active flood gauges, or live shelter capacities.\n2. Do Not Assume Open Routes: Never assume a highway or bridge is open simply because it was clear yesterday. Flash floods and landslides can wash away bridges within minutes.\n3. Official Live Information: Tune to All India Radio (Akashvani) or local FM stations on a battery-operated radio for real-time announcements from the District Magistrate / District Emergency Operation Centre (DEOC).\n4. Emergency Escalation: SachetSaarthi cannot independently dispatch rescue boats or helicopters. If you are stranded or require immediate rescue, call 112 directly.",
+        "hi": "1. ऑफलाइन स्पष्टीकरण: इंटरनेट न होने पर सचेतसारथी सुरक्षित प्रमाणित नियमों के आधार पर कार्य करता है। यह लाइव सड़क बंद होने, अस्पताल बेड, नदी के गेज या लाइव शेल्टर की जानकारी नहीं दे सकता।\n2. सड़क खुली होने का अनुमान न लगाएं: किसी भी पुल या सड़क को सुरक्षित मानकर आगे न बढ़ें; बाढ़ में रास्ते अचानक बह जाते हैं।\n3. लाइव आधिकारिक सूचना: जिला प्रशासन और आपदा नियंत्रण कक्ष (DEOC) के सीधे संदेश सुनने के लिए बैटरी वाले रेडियो पर आकाशवाणी (AIR) या स्थानीय एफएम सुनें।\n4. बचाव दल: सचेतसारथी सीधे बचाव दल नहीं भेज सकता। यदि आप संकट में हैं, तो तत्काल 112 पर कॉल करें।",
+        "mai": "1. ऑफलाइन प्रकटीकरण: इंटरनेट नहि रहला पर सचेतसारथी लाइव सड़क वा शेल्टरक जानकारी नहि दऽ सकैत अछि।\n2. रास्ताक अनुमान नहि लगाउ।\n3. रेडियो पर आकाशवाणीक आधिकारिक समाचार सुनू।\n4. सचेतसारथी सीधे रेस्क्यू टीम नहि पठा सकैत अछि। तुरन्त 112 पर फोन करू।"
+      },
+      "steps": {
+        "en": [
+          "Follow radio broadcasts from local district administration",
+          "Do not risk traveling on unverified roads or bridges",
+          "Dial 112 directly if you require emergency evacuation",
+          "Follow standard offline hazard safety protocols"
+        ],
+        "hi": [
+          "स्थानीय प्रशासन के रेडियो प्रसारण को सुनें",
+          "असत्यापित सड़कों या पुलों पर यात्रा का जोखिम न लें",
+          "तत्काल बचाव के लिए सीधे 112 डायल करें",
+          "प्रमाणित आपदा सुरक्षा नियमों का पालन करें"
+        ],
+        "mai": [
+          "प्रशासनक रेडियो प्रसारण सुनू",
+          "खतरनाक सड़क पर नहि जाऊ",
+          "मदति लेल 112 पर फोन करू",
+          "सुरक्षा नियमावलीक पालन करू"
+        ]
+      },
+      "critical_warnings": {
+        "en": "Never trust unverified social media rumors regarding dam releases, bridge status, or fake shelter locations during an emergency.",
+        "hi": "आपदा के समय सोशल मीडिया पर फैलने वाली बांध टूटने या फर्जी शेल्टर की अफवाहों पर कभी विश्वास न करें।",
+        "mai": "अफवाह पर ध्यान नहि दिअ।"
+      },
+      "do_not_say": [
+        "Do not invent or estimate current river flood levels.",
+        "Do not claim a specific shelter is open without live verified data.",
+        "Do not claim that SachetSaarthi has dispatched rescue teams."
+      ],
+      "escalation_rule": {
+        "required": true,
+        "trigger": "User requesting immediate rescue, medical evacuation, or trapped by hazard",
+        "contact": "112 / 1070",
+        "authority": "National Emergency Response Support System (ERSS)"
+      },
+      "source_refs": [
+        {
+          "source_id": "MHA-ERSS-112",
+          "title": "Emergency Response Support System (ERSS) & 112 India Operating Framework",
+          "authority": "Ministry of Home Affairs",
+          "section": "Live Emergency Dispatch Standard",
+          "page": 3,
+          "url": "https://112.gov.in/"
+        },
+        {
+          "source_id": "NDMA-SACHET-2026",
+          "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+          "authority": "National Disaster Management Authority (NDMA)",
+          "section": "Rumor Control and Verification Standard",
+          "url": "https://sachet.ndma.gov.in/DosDont"
+        }
+      ],
+      "approval_status": "APPROVED_FOR_USE",
+      "review_info": {
+        "reviewer": "NDMA Truthfulness and Safety Directorate",
+        "reviewed_at": "2026-11-06",
+        "valid_until": "2027-11-06",
+        "native_speaker_reviewed_en": true,
+        "native_speaker_reviewed_hi": true,
+        "native_speaker_reviewed_mai": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+# SachetSaarthi Backend — Base Configuration
+# Secrets must NOT be stored here. Use environment variables (see .env.example).
+spring:
+  application:
+    name: sachetsaarthi
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 4MB
+
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Application-specific configuration
+sachetsaarthi:
+  api:
+    version: v1
+  alerts:
+    # Maximum accepted CAP XML size in bytes (2 MB) — XXE / resource-exhaustion guard.
+    max-cap-xml-bytes: 2097152
+  cors:
+    # Comma-separated allowed origins for the admin UI. Override in production.
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:3000}
+  security:
+    # Development-only API key for admin endpoints. MUST be overridden in production.
+    admin-api-key: ${SACHET_ADMIN_API_KEY:dev-admin-key-change-me}
+  ai:
+    max-question-length: 2000
+    max-context-chars: 8000
+    retrieval-top-k: 5
+    log-questions: false
+    llm:
+      provider: ollama
+      enabled: ${SACHET_AI_LLM_ENABLED:true}
+      timeout-seconds: 120
+      max-tokens: 256
+      temperature: 0.2
+      ollama:
+        base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+        model: ${OLLAMA_MODEL:qwen2.5:3b}
+  conversation:
+    session-ttl-seconds: ${CONVERSATION_SESSION_TTL_SECONDS:7200}
+    max-history-messages: ${CONVERSATION_MAX_HISTORY_MESSAGES:10}
+    max-history-chars: ${CONVERSATION_MAX_HISTORY_CHARS:3000}
+  voice:
+    enabled: true
+    max-file-size-mb: 25
+    max-duration-seconds: 60
+    min-confidence-threshold: 0.50
+    asr:
+      provider: whisper-http
+      whisper-endpoint: http://localhost:8000/api/v1/voice/transcribe
+      timeout-seconds: 15
+    tts:
+      provider: piper-http
+      piper-endpoint: http://localhost:8000/api/v1/voice/speak
+      timeout-seconds: 15
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized
+      probes:
+        enabled: true
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    root: INFO
+    in.sachetsaarthi: INFO

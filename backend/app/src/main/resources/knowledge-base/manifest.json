@@ -1,0 +1,53 @@
+{
+  "manifest_version": "1.0.0",
+  "knowledge_version": "2026.11-rc1",
+  "package_name": "sachetsaarthi-verified-emergency-kb",
+  "generated_at": "2026-11-06T12:00:00Z",
+  "governing_authority": "National Disaster Management Authority (NDMA) & NIDM Guidelines Alignment",
+  "target_profiles": [
+    "embedded-spring-boot",
+    "pwa-client",
+    "edge-gateway"
+  ],
+  "supported_languages": [
+    "en",
+    "hi",
+    "mai"
+  ],
+  "hazard_coverage": [
+    "FLOOD",
+    "EARTHQUAKE",
+    "CYCLONE",
+    "LIGHTNING",
+    "HEATWAVE",
+    "LANDSLIDE",
+    "FIRE",
+    "TSUNAMI",
+    "CHEMICAL_SPILL",
+    "CROSS_CUTTING_EMERGENCY"
+  ],
+  "card_count": 20,
+  "files": [
+    {
+      "path": "answer-cards/master-cards.json",
+      "sha256": "853A20D7D8C19804B04963CC2BD069FE97F31FE45F27BE8BE7DF5BD4AFDDA1FF",
+      "description": "Curated, deterministic answer cards for text and voice offline responses"
+    },
+    {
+      "path": "sources/source-registry.json",
+      "sha256": "3AEED1DDB5D8C6F48F69361EC861E587CEE4F9E3CC85FEEFA5225BCB2CDC09D8",
+      "description": "Authoritative registry of official disaster management guidelines & SOPs"
+    },
+    {
+      "path": "translations/glossary.json",
+      "sha256": "366F7A635E56A4F24671AE62820DA921B0F2F8A09DA0A89D664B17C4015D55FD",
+      "description": "Multilingual emergency synonyms, phonetic confusion variants, and ASR aliases"
+    }
+  ],
+  "review_status": {
+    "domain_reviewed": true,
+    "reviewed_by": "SachetSaarthi Emergency Safety Architecture Team",
+    "review_date": "2026-11-06",
+    "next_review_due": "2027-05-06"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "SachetSaarthi — Alert Ingestion API (Milestone 1)",
+    "description": "Postman collection for SachetSaarthi alert ingestion and lifecycle (Layer 2). Administrator endpoints require the X-Admin-Api-Key header.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "adminKey", "value": "dev-admin-key-change-me" },
+    { "key": "alertId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/v1/health", "host": ["{{baseUrl}}"], "path": ["api", "v1", "health"] }
+      }
+    },
+    {
+      "name": "Create manual alert",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var json = pm.response.json();",
+              "if (json.id) { pm.collectionVariables.set('alertId', json.id); }"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "X-Admin-Api-Key", "value": "{{adminKey}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"identifier\": \"FLOOD-2026-001\",\n  \"sender\": \"admin@example.gov.in\",\n  \"event\": \"Flood\",\n  \"category\": \"Met\",\n  \"scope\": \"Public\",\n  \"urgency\": \"IMMEDIATE\",\n  \"severity\": \"SEVERE\",\n  \"certainty\": \"LIKELY\",\n  \"effectiveTime\": \"2026-07-01T10:00:00Z\",\n  \"onsetTime\": \"2026-07-01T11:00:00Z\",\n  \"expiryTime\": \"2026-07-02T10:00:00Z\",\n  \"headline\": \"Flood warning for district X\",\n  \"description\": \"Heavy rainfall expected to cause flooding.\",\n  \"instruction\": \"Move to higher ground. Avoid riverbanks.\",\n  \"language\": \"en-IN\",\n  \"areas\": [\n    {\n      \"areaDescription\": \"District X riverbank\",\n      \"polygon\": [[85.0, 25.0], [85.5, 25.0], [85.5, 25.5]],\n      \"circle\": { \"latitude\": 25.25, \"longitude\": 85.25, \"radiusKm\": 10 }\n    }\n  ]\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/api/v1/alerts/manual", "host": ["{{baseUrl}}"], "path": ["api", "v1", "alerts", "manual"] }
+      }
+    },
+    {
+      "name": "Ingest CAP XML (raw body)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/xml" },
+          { "key": "X-Admin-Api-Key", "value": "{{adminKey}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\">\n  <identifier>CAP-FLOOD-001</identifier>\n  <sender>cap-sender@example.gov.in</sender>\n  <sent>2026-07-01T10:00:00Z</sent>\n  <status>Actual</status>\n  <msgType>Alert</msgType>\n  <scope>Public</scope>\n  <info>\n    <category>Met</category>\n    <event>Flood</event>\n    <urgency>Immediate</urgency>\n    <severity>Severe</severity>\n    <certainty>Likely</certainty>\n    <effective>2026-07-01T10:00:00Z</effective>\n    <onset>2026-07-01T11:00:00Z</onset>\n    <expires>2030-07-02T10:00:00Z</expires>\n    <headline>CAP flood warning</headline>\n    <description>Flood expected.</description>\n    <instruction>Move to higher ground.</instruction>\n    <language>en-IN</language>\n    <area>\n      <areaDesc>District X</areaDesc>\n      <circle>25.25,85.25 10</circle>\n    </area>\n  </info>\n</alert>"
+        },
+        "url": { "raw": "{{baseUrl}}/api/v1/alerts/cap", "host": ["{{baseUrl}}"], "path": ["api", "v1", "alerts", "cap"] }
+      }
+    },
+    {
+      "name": "List alerts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/alerts?page=0&size=20",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "alerts"],
+          "query": [
+            { "key": "page", "value": "0" },
+            { "key": "size", "value": "20" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get alert by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/v1/alerts/{{alertId}}", "host": ["{{baseUrl}}"], "path": ["api", "v1", "alerts", "{{alertId}}"] }
+      }
+    },
+    {
+      "name": "Get alert history",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/v1/alerts/{{alertId}}/history", "host": ["{{baseUrl}}"], "path": ["api", "v1", "alerts", "{{alertId}}", "history"] }
+      }
+    }
+  ]
+}

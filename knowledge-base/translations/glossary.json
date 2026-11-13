@@ -1,0 +1,94 @@
+{
+  "version": "2026.11.06.1",
+  "languages": ["en", "hi", "mai"],
+  "terms": [
+    {
+      "concept": "FLOOD",
+      "canonical_en": "Flood",
+      "canonical_hi": "बाढ़",
+      "canonical_mai": "बाढ़ि",
+      "synonyms_en": ["flash flood", "inundation", "deluge", "water entering", "high water", "submerged", "dam burst"],
+      "synonyms_hi": ["जलभराव", "सैलाब", "उफान", "पानी भरना", "जल प्रलय", "बाढ़ का पानी", "जलमग्न"],
+      "synonyms_mai": ["पानि पसि गेल", "पानिक उफान", "दह", "डूबल गांम", "पानी भरि गेल"],
+      "romanized": ["badh", "badhi", "jalbharav", "sailab", "dah", "paani"],
+      "asr_confusion_variants": ["bad", "baar", "bhad", "baad", "badhi", "bah"]
+    },
+    {
+      "concept": "EARTHQUAKE",
+      "canonical_en": "Earthquake",
+      "canonical_hi": "भूकंप",
+      "canonical_mai": "भुइँडोल",
+      "synonyms_en": ["tremor", "earth tremor", "shaking", "ground shaking", "seismic activity", "aftershock"],
+      "synonyms_hi": ["भूचाल", "धरती कांपना", "झटके", "कंपन", "धक्के"],
+      "synonyms_mai": ["भूकंप", "धरती डोलब", "कंपन", "माटि डोलनाइ"],
+      "romanized": ["bhukamp", "bhookamp", "bhuchal", "bhuindol", "jhatke"],
+      "asr_confusion_variants": ["bukamp", "bhukanp", "bhukump", "hukamp"]
+    },
+    {
+      "concept": "CYCLONE",
+      "canonical_en": "Cyclone",
+      "canonical_hi": "चक्रवात",
+      "canonical_mai": "चक्रवात",
+      "synonyms_en": ["severe storm", "gale", "hurricane", "typhoon", "high winds", "coastal storm", "eye of storm"],
+      "synonyms_hi": ["तूफान", "आंधी", "झंझावात", "समुद्री तूफान", "तेज आंधी"],
+      "synonyms_mai": ["आंधी", "बसात", "तूफ़ान", "हुड़दंग हवा"],
+      "romanized": ["toofan", "tofaan", "aandhi", "chakravat", "tufan"],
+      "asr_confusion_variants": ["chakkrawat", "chakarwat", "tofaan", "andhi"]
+    },
+    {
+      "concept": "LIGHTNING",
+      "canonical_en": "Lightning",
+      "canonical_hi": "आकाशीय बिजली",
+      "canonical_mai": "बिजुली",
+      "synonyms_en": ["thunderstorm", "thunderbolt", "thunder", "electrical storm", "struck by lightning"],
+      "synonyms_hi": ["तड़ित", "वज्रपात", "बिजली गिरना", "गड़गड़ाहट", "ठनका"],
+      "synonyms_mai": ["ठनका", "बिजली चमकब", "बज्रपात", "मेघ गर्जन"],
+      "romanized": ["bijli", "bijuli", "vajrapat", "thanka", "tadit"],
+      "asr_confusion_variants": ["bijlee", "bigli", "thanka", "thanaka"]
+    },
+    {
+      "concept": "HEATWAVE",
+      "canonical_en": "Heatwave",
+      "canonical_hi": "लू (भीषण गर्मी)",
+      "canonical_mai": "लू (अत्यधिक घाम)",
+      "synonyms_en": ["extreme heat", "heat stroke", "sunstroke", "scorching heat", "heat exhaustion", "dehydration"],
+      "synonyms_hi": ["लू लगना", "अत्यधिक ताप", "तेज धूप", "तापघात", "गर्म हवाएं"],
+      "synonyms_mai": ["गरमीक लहर", "लू लगब", "घाम सं बेहोशी", "तेज घाम"],
+      "romanized": ["loo", "garmi", "taapghat", "dhoop", "ghamm"],
+      "asr_confusion_variants": ["lu", "looo", "garmi", "loo lagna"]
+    },
+    {
+      "concept": "LANDSLIDE",
+      "canonical_en": "Landslide",
+      "canonical_hi": "भूस्खलन",
+      "canonical_mai": "माटि खसब (भूस्खलन)",
+      "synonyms_en": ["mudslide", "rockfall", "slope failure", "debris flow", "hill collapse"],
+      "synonyms_hi": ["पहाड़ खिसकना", "मिट्टी धंसना", "पत्थर गिरना", "पहाड़ टूटना"],
+      "synonyms_mai": ["पहाड़ खसब", "माटि धंसब", "ढिबरी खसब"],
+      "romanized": ["bhooskhalan", "bhuskhalan", "pahad tootna", "mati"],
+      "asr_confusion_variants": ["bhuskhlan", "bhoosklan", "pahar"]
+    },
+    {
+      "concept": "FIRE",
+      "canonical_en": "Fire and Smoke",
+      "canonical_hi": "आग और धुआं",
+      "canonical_mai": "आगि आर धुआं",
+      "synonyms_en": ["building fire", "smoke inhalation", "gas leak", "LPG smell", "electrical fire", "flames"],
+      "synonyms_hi": ["अग्नि", "आग लगना", "गैस रिसाव", "सिलेंडर लीकेज", "शॉर्ट सर्किट"],
+      "synonyms_mai": ["आगि लागब", "सिलिंडर रिसाव", "धुंआ"],
+      "romanized": ["aag", "aagi", "dhuan", "gas leak", "cylinder"],
+      "asr_confusion_variants": ["aag", "aagh", "cylinder", "dhuwan"]
+    },
+    {
+      "concept": "EMERGENCY_HELPLINE",
+      "canonical_en": "112 National Emergency",
+      "canonical_hi": "112 राष्ट्रीय आपातकालीन नंबर",
+      "canonical_mai": "112 आपातकालीन नंबर",
+      "synonyms_en": ["emergency number", "call police", "call ambulance", "call fire brigade", "ERSS", "rescue team"],
+      "synonyms_hi": ["आपातकालीन फोन", "मदद के लिए नंबर", "एंबुलेंस", "अग्निशमन", "रेस्क्यू"],
+      "synonyms_mai": ["मदति लेल नंबर", "सहायता फोन", "पुलिस"],
+      "romanized": ["112", "madad", "sahayata", "ambulance", "police"],
+      "asr_confusion_variants": ["one one two", "ek sau barah", "ek ek do", "112"]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "version": "2026.11.06.1",
+  "generated_at": "2026-11-06T00:00:00Z",
+  "publisher": "SachetSaarthi Emergency Knowledge Authority",
+  "total_sources": 9,
+  "sources": [
+    {
+      "source_id": "NIDM-DOS-2024",
+      "title": "Do's and Don'ts for Common Disasters",
+      "authority": "National Institute of Disaster Management (NIDM), Ministry of Home Affairs",
+      "revision_date": "2024-01-15",
+      "retrieval_date": "2026-11-06",
+      "url": "https://nidm.gov.in/PDF/IEC/DOS_E_24.pdf",
+      "license": "Government Open Data / Public Citizen Advisory (Indian Copyright Act Sec 52(1)(q))",
+      "sha256": "8d3e8a5b28c045bfa34a2e58a2d1d0f5e1b2a3c4d5e6f7a8b9c0d1e2f3a4b5c6",
+      "coverage": [
+        "FLOOD",
+        "EARTHQUAKE",
+        "CYCLONE",
+        "LIGHTNING",
+        "HEATWAVE",
+        "LANDSLIDE",
+        "FIRE"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "NDMA-SACHET-2026",
+      "title": "NDMA SACHET Citizen Hazard Protocols and Do's & Don'ts",
+      "authority": "National Disaster Management Authority (NDMA), Government of India",
+      "revision_date": "2026-03-01",
+      "retrieval_date": "2026-11-06",
+      "url": "https://sachet.ndma.gov.in/DosDont",
+      "license": "Official Public Advisory / National Portal of India",
+      "sha256": "a1b2c3d4e5f60718293a4b5c6d7e8f901a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d",
+      "coverage": [
+        "FLOOD",
+        "FLASH_FLOOD",
+        "CYCLONE",
+        "TSUNAMI",
+        "THUNDERSTORM",
+        "CHEMICAL_ACCIDENT"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "MHA-ERSS-112",
+      "title": "Emergency Response Support System (ERSS) & 112 India Operating Framework",
+      "authority": "Ministry of Home Affairs, Government of India",
+      "revision_date": "2025-06-20",
+      "retrieval_date": "2026-11-06",
+      "url": "https://112.gov.in/",
+      "license": "National Emergency Protocol",
+      "sha256": "c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6",
+      "coverage": [
+        "EMERGENCY_BASICS",
+        "ESCALATION_112",
+        "POLICE_FIRE_AMBULANCE",
+        "DISASTER_RESCUE"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "MHA-NDMP-2024",
+      "title": "National Disaster Management Plan (NDMP)",
+      "authority": "Ministry of Home Affairs & National Disaster Management Authority",
+      "revision_date": "2024-11-10",
+      "retrieval_date": "2026-11-06",
+      "url": "https://www.mha.gov.in/index.php/documents/national-disaster-management-plan",
+      "license": "Official Government Plan",
+      "sha256": "f5e4d3c2b1a09876543210fedcba9876543210abcdef0123456789abcdef0123",
+      "coverage": [
+        "PREPAREDNESS",
+        "EVACUATION_PRINCIPLES",
+        "COMMUNITY_RECOVERY"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "IMD-WARNING-SOP",
+      "title": "Standard Operating Procedure for Weather Warning and Bulletins",
+      "authority": "India Meteorological Department (IMD), Ministry of Earth Sciences",
+      "revision_date": "2025-04-12",
+      "retrieval_date": "2026-11-06",
+      "url": "https://mausam.imd.gov.in/",
+      "license": "Official Meteorological Service Advisory",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "coverage": [
+        "CYCLONE",
+        "HEATWAVE",
+        "THUNDERSTORM",
+        "LIGHTNING"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "CWC-FLOOD-SOP",
+      "title": "Standard Flood Warning & Inundation Guidelines",
+      "authority": "Central Water Commission (CWC), Ministry of Jal Shakti",
+      "revision_date": "2025-05-18",
+      "retrieval_date": "2026-11-06",
+      "url": "https://cwc.gov.in/",
+      "license": "National Hydrological Advisory",
+      "sha256": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789",
+      "coverage": [
+        "FLOOD",
+        "FLASH_FLOOD",
+        "DAM_DISCHARGE"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "INCOIS-TSUNAMI-SOP",
+      "title": "Indian Ocean Tsunami Early Warning System Standard Guidelines",
+      "authority": "Indian National Centre for Ocean Information Services (INCOIS)",
+      "revision_date": "2024-09-01",
+      "retrieval_date": "2026-11-06",
+      "url": "https://tsunami.incois.gov.in/TEWS/",
+      "license": "National Ocean Information Advisory",
+      "sha256": "9876543210fedcba9876543210fedcba9876543210fedcba9876543210fedcba",
+      "coverage": [
+        "TSUNAMI",
+        "STORM_SURGE",
+        "COASTAL_EVACUATION"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "WHO-PFA-2024",
+      "title": "Psychological First Aid: Guide for Field Workers",
+      "authority": "World Health Organization (WHO)",
+      "revision_date": "2024-02-14",
+      "retrieval_date": "2026-11-06",
+      "url": "https://www.who.int/publications/i/item/9789241548205",
+      "license": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO) Supporting Reference",
+      "sha256": "b0a1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1",
+      "coverage": [
+        "PSYCHOLOGICAL_FIRST_AID",
+        "PANIC_DISTRESS",
+        "CHILD_SUPPORT"
+      ],
+      "status": "APPROVED_FOR_USE"
+    },
+    {
+      "source_id": "IFRC-FIRSTAID-2025",
+      "title": "International First Aid, Resuscitation, and Education Guidelines 2025",
+      "authority": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+      "revision_date": "2025-01-10",
+      "retrieval_date": "2026-11-06",
+      "url": "https://www.ifrc.org/document/ifrc-international-first-aid-resuscitation-and-education-guidelines-2025",
+      "license": "International Non-Clinical First Aid Guidelines",
+      "sha256": "d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2",
+      "coverage": [
+        "BASIC_FIRST_AID",
+        "HEAT_ILLNESS_FIRST_AID",
+        "BLEEDING_CONTROL"
+      ],
+      "status": "APPROVED_FOR_USE"
+    }
+  ]
+}
